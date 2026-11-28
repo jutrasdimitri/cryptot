@@ -1189,6 +1189,24 @@
       }
     },
     {
+      "id": "pcr1N4T47qE",
+      "type": "short",
+      "title": "Why the Close Counts, Not the Wick",
+      "date": "2026-11-28",
+      "duration": "0:46",
+      "durationISO": "PT46S",
+      "url": "https://youtube.com/shorts/pcr1N4T47qE",
+      "thumbnail": "https://i.ytimg.com/vi/pcr1N4T47qE/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "A wick is a quick trip above or below a level during the day: the price visits, but it does not stay. The close is where the price finishes the day, and that is the score that counts. This week Ether traded above its repair line three days in a row and closed below it three days in a row; Bitcoin touched $62,000 and closed below $60,000. A visit is not a hold."
+        ],
+        "fr": [
+          "Une meche, c est un aller-retour rapide au-dessus ou au-dessous d un niveau pendant la journee : le prix visite, mais il ne reste pas. La cloture, c est la ou le prix finit la journee. Cette semaine, Ether a trade au-dessus de sa ligne de reparation trois jours de suite et cloture au-dessous trois jours de suite; Bitcoin a touche 62 000 $ et cloture sous 60 000 $. Une visite n est pas un maintien."
+        ]
+      }
+    },
+    {
       "id": "b5GcCWakrrc",
       "type": "short",
       "title": "Bitcoin Loses $60K Close: Cardano Alone Holds",
