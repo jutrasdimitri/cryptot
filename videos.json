@@ -3,6 +3,31 @@
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
+      "id": "MYOFQuGsVJo",
+      "type": "longform",
+      "title": "Bitcoin's Worst ETF Month: $5.78B Out, Weekly Close Next",
+      "date": "2026-11-28",
+      "duration": "9:21",
+      "durationISO": "PT9M21S",
+      "url": "https://www.youtube.com/watch?v=MYOFQuGsVJo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/MYOFQuGsVJo",
+      "thumbnail": "https://i.ytimg.com/vi/MYOFQuGsVJo/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "US spot Bitcoin ETFs lost a record $5.78 billion in November (Farside) - $389M more on Nov 27, $327.2M of it from BlackRock's IBIT, an eighth straight outflow session",
+          "Whale wallets (1,000 to 10,000 BTC) accumulated 121,117 BTC on the other side from Sep 30 to Nov 21 (CryptoQuant)",
+          "Bitcoin closed below $60,000 on Nov 27 at $59,858.49 and Cardano defends its $0.14245 floor for a fifth straight close; Sunday's weekly close grades the month",
+          "Full Power 5 TA revisiting the levels coin by coin - ADA, ETH, SOL, XRP, BTC; not a promo day"
+        ],
+        "fr": [
+          "Les ETF Bitcoin spot US ont perdu un record de 5,78 G$ en novembre (Farside) - 389 M$ de plus le 27 nov., dont 327,2 M$ d IBIT de BlackRock, 8e seance de sorties de suite",
+          "Les portefeuilles baleines (1 000 a 10 000 BTC) ont accumule 121 117 BTC de l autre cote du 30 sept. au 21 nov. (CryptoQuant)",
+          "Bitcoin a cloture sous 60 000 $ le 27 nov. a 59 858,49 $ et Cardano defend son plancher de 0,14245 $ pour une 5e cloture de suite; la cloture hebdo de dimanche grade le mois",
+          "TA Power 5 complet en revisite des niveaux, coin par coin - ADA, ETH, SOL, XRP, BTC; pas un jour promo"
+        ]
+      }
+    },
+    {
       "id": "CYNnGyycHvA",
       "type": "longform",
       "title": "Options Expired, No Pin: Bitcoin Slips Below $60K",
