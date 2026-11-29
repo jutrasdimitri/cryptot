@@ -506,7 +506,7 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
       <div class="relative group">
         <div class="absolute -inset-1 bg-gradient-to-r from-[#FFFFFF] to-gray-500 rounded-lg blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
         <div class="relative bg-black border border-[#FFFFFF]/30 p-2">
-          <img src="xrp-noel-hoodie.jpg" alt="XRP Christmas Hoodie" class="w-full h-[600px] object-cover object-center shadow-2xl">
+          <img src="xrp-noel-hoodie.jpg" alt="XRP Christmas Hoodie" class="w-full h-auto object-contain shadow-2xl">
         </div>
       </div>
 
@@ -638,6 +638,10 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
         <label class="hp-field" aria-hidden="true">Website<input type="text" name="website" autocomplete="off" tabindex="-1"></label>
         <input type="hidden" name="ts" id="orderTs" value=""><input type="hidden" id="productKey" name="ProductKey" value=""><input type="hidden" id="productInput" name="Product" value=""><input type="hidden" id="currencyInput" name="SelectedCurrency" value="USD">
         <div><label class="block text-gray-400 text-xs mb-1 uppercase">Selected Item</label><div id="productDisplay" class="text-white font-orbitron text-lg border-b border-gray-700 pb-2"></div></div>
+        <div>
+          <label class="block text-gray-400 text-xs mb-1 uppercase">Total</label>
+          <div id="modalTotal" class="text-brand-green font-orbitron text-lg border-b border-gray-700 pb-2"></div>
+        </div>
         <div class="grid grid-cols-2 gap-4">
           <div><label class="block text-gray-400 text-xs mb-1 uppercase">Size</label><select name="Size" class="w-full bg-black border border-gray-700 text-white p-3 focus:border-brand-green"><option>S</option><option>M</option><option>L</option><option>XL</option><option>2XL</option></select></div>
           <div><label class="block text-gray-400 text-xs mb-1 uppercase">Qty</label><select name="Quantity" class="w-full bg-black border border-gray-700 text-white p-3 focus:border-brand-green"><option>1</option><option>2</option><option>3</option></select></div>
@@ -742,6 +746,7 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
     }
 
     function cryptoBasePrice(productKey) {
+      if (/-NOEL-HOODIE/.test(productKey)) return 59.99;
       if (/HOODIE/.test(productKey)) return 69.99;
       if (/^(BTC|ETH|ADA|XRP|SOL)$/.test(productKey)) return 35;
       const el = document.querySelector(".price-display");
@@ -808,6 +813,22 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
     // MODAL & PAYMENTS
     const orderForm = document.getElementById("orderForm"); const statusBox = document.getElementById("orderStatusBox"); const errorBox = document.getElementById("orderErrorBox"); const submitBtn = document.getElementById("submitBtn"); const paySelect = document.getElementById("paymentSelect"); const payLogosRow = document.getElementById("payLogosRow");
    
+
+    function updateModalTotal() {
+      const tot = document.getElementById("modalTotal");
+      if (!tot) return;
+      const el = document.querySelector(".price-display");
+      const base = el ? parseFloat(el.getAttribute("data-base")) : NaN;
+      if (isNaN(base)) { tot.innerText = ""; return; }
+      const qtyEl = orderForm ? orderForm.querySelector('select[name="Quantity"]') : null;
+      const qty = qtyEl ? (parseInt(qtyEl.value, 10) || 1) : 1;
+      const curr = (typeof currentCurrency !== "undefined" && currentCurrency) ? currentCurrency : "USD";
+      let total = base * qty;
+      if (typeof rates !== "undefined" && rates && rates[curr]) total = total * rates[curr];
+      const val = total.toFixed(2).replace('.00', '');
+      tot.innerText = (curr === "EUR") ? val + " \u20ac EUR" : "$" + val + " " + curr;
+    }
+
     function openModal(productKey, productLabel) {
       document.getElementById("orderModal").classList.remove("hidden");
       document.getElementById("productKey").value = productKey;
@@ -816,7 +837,7 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
       const currInput = document.getElementById("currencyInput"); if (currInput) currInput.value = "USD";
       statusBox.classList.add("hidden"); errorBox.classList.add("hidden"); orderForm.classList.remove("hidden"); submitBtn.disabled = false; submitBtn.classList.remove("opacity-60", "cursor-not-allowed");
       document.getElementById("orderTs").value = String(Date.now());
-      if (paySelect) paySelect.value = "CARD"; updatePaymentUI();
+      if (paySelect) paySelect.value = "CARD"; updatePaymentUI(); updateModalTotal();
     }
     function closeModal(reset = false) { document.getElementById("orderModal").classList.add("hidden"); if (reset) { orderForm.reset(); const currInput = document.getElementById("currencyInput"); if (currInput) currInput.value = "USD"; } }
    
@@ -828,6 +849,8 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
       const map = { BTC:"btc", ETH:"eth", ADA:"ada", XRP:"xrp", SOL:"sol" }; payLogosRow.appendChild(getIconNode(map[mode] || "btc")); submitBtn.textContent = "SOUMETTRE / SUBMIT";
     }
     paySelect.addEventListener("change", updatePaymentUI);
+    const qtySelectEl = orderForm ? orderForm.querySelector('select[name="Quantity"]') : null;
+    if (qtySelectEl) qtySelectEl.addEventListener("change", updateModalTotal);
 
     orderForm.addEventListener("submit", async (e) => {
       e.preventDefault(); errorBox.classList.add("hidden"); statusBox.classList.add("hidden");

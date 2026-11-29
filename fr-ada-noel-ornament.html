@@ -566,7 +566,7 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
       <div class="relative group">
         <div class="absolute -inset-1 bg-gradient-to-r from-[#0033AD] to-blue-600 rounded-lg blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
         <div class="relative bg-black border border-[#0033AD]/30 p-2">
-          <img src="ada-noel-ornament.jpg" alt="Ornement en bois Cardano Noël" class="w-full h-[600px] object-cover object-center shadow-2xl">
+          <img src="ada-noel-ornament.jpg" alt="Ornement en bois Cardano Noël" class="w-full h-auto object-contain shadow-2xl">
         </div>
       </div>
 
@@ -721,6 +721,10 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
           <label class="block text-gray-400 text-xs mb-1 uppercase">Article Sélectionné</label>
           <div id="productDisplay" class="text-white font-orbitron text-lg border-b border-gray-700 pb-2"></div>
         </div>
+        <div>
+          <label class="block text-gray-400 text-xs mb-1 uppercase">Total</label>
+          <div id="modalTotal" class="text-brand-green font-orbitron text-lg border-b border-gray-700 pb-2"></div>
+        </div>
 
         <div class="grid grid-cols-2 gap-4">
           <div>
@@ -868,6 +872,22 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
     const paySelect = document.getElementById("paymentSelect");
     const payLogosRow = document.getElementById("payLogosRow");
 
+
+    function updateModalTotal() {
+      const tot = document.getElementById("modalTotal");
+      if (!tot) return;
+      const el = document.querySelector(".price-display");
+      const base = el ? parseFloat(el.getAttribute("data-base")) : NaN;
+      if (isNaN(base)) { tot.innerText = ""; return; }
+      const qtyEl = orderForm ? orderForm.querySelector('select[name="Quantity"]') : null;
+      const qty = qtyEl ? (parseInt(qtyEl.value, 10) || 1) : 1;
+      const curr = (typeof currentCurrency !== "undefined" && currentCurrency) ? currentCurrency : "USD";
+      let total = base * qty;
+      if (typeof rates !== "undefined" && rates && rates[curr]) total = total * rates[curr];
+      const val = total.toFixed(2).replace('.00', '');
+      tot.innerText = (curr === "EUR") ? val + " \u20ac EUR" : "$" + val + " " + curr;
+    }
+
     function openModal(productKey, productLabel) {
       document.getElementById("orderModal").classList.remove("hidden");
       document.getElementById("productKey").value = productKey;
@@ -885,6 +905,7 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
       if(ts) ts.value = String(Date.now());
       if (paySelect) paySelect.value = "CARD";
       updatePaymentUI();
+      updateModalTotal();
     }
 
     function closeModal(reset = false) {
@@ -914,6 +935,8 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
     }
 
     if(paySelect) paySelect.addEventListener("change", updatePaymentUI);
+    const qtySelectEl = orderForm ? orderForm.querySelector('select[name="Quantity"]') : null;
+    if (qtySelectEl) qtySelectEl.addEventListener("change", updateModalTotal);
 
     // --- LOGIQUE D'ENVOI ---
     if(orderForm) {
