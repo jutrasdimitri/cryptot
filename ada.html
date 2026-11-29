@@ -781,6 +781,10 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
           <label class="block text-gray-400 text-xs mb-1 uppercase">Selected Item</label>
           <div id="productDisplay" class="text-white font-orbitron text-lg border-b border-gray-700 pb-2"></div>
         </div>
+        <div>
+          <label class="block text-gray-400 text-xs mb-1 uppercase">Total</label>
+          <div id="modalTotal" class="text-brand-green font-orbitron text-lg border-b border-gray-700 pb-2"></div>
+        </div>
 
         <div class="grid grid-cols-2 gap-4">
           <div>
@@ -901,6 +905,44 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
     const paySelect = document.getElementById("paymentSelect");
     const payLogosRow = document.getElementById("payLogosRow");
 
+    function productBasePrice() {
+      const keyEl = document.getElementById("productKey");
+      const key = keyEl ? keyEl.value : "";
+      if (key) {
+        const btns = document.querySelectorAll("[onclick*='openModal']");
+        for (let i = 0; i < btns.length; i++) {
+          const oc = btns[i].getAttribute("onclick") || "";
+          if (oc.indexOf("'" + key + "'") !== -1 || oc.indexOf('"' + key + '"') !== -1) {
+            let node = btns[i];
+            while (node && node !== document.body) {
+              if (node.querySelectorAll) {
+                const pds = node.querySelectorAll(".price-display");
+                if (pds.length === 1) return parseFloat(pds[0].getAttribute("data-base"));
+                if (pds.length > 1) return NaN;
+              }
+              node = node.parentElement;
+            }
+          }
+        }
+      }
+      const el = document.querySelector(".price-display");
+      return el ? parseFloat(el.getAttribute("data-base")) : NaN;
+    }
+
+    function updateModalTotal() {
+      const tot = document.getElementById("modalTotal");
+      if (!tot) return;
+      const base = productBasePrice();
+      if (isNaN(base)) { tot.innerText = ""; return; }
+      const qtyEl = orderForm ? orderForm.querySelector('select[name="Quantity"]') : null;
+      const qty = qtyEl ? (parseInt(qtyEl.value, 10) || 1) : 1;
+      const curr = (typeof currentCurrency !== "undefined" && currentCurrency) ? currentCurrency : "USD";
+      let total = base * qty;
+      if (typeof rates !== "undefined" && rates && rates[curr]) total = total * rates[curr];
+      const val = total.toFixed(2).replace('.00', '');
+      tot.innerText = (curr === "EUR") ? val + " \u20ac EUR" : "$" + val + " " + curr;
+    }
+
     function openModal(productKey, productLabel) {
       document.getElementById("orderModal").classList.remove("hidden");
       document.getElementById("productKey").value = productKey;
@@ -918,6 +960,7 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
       if(ts) ts.value = String(Date.now());
       if (paySelect) paySelect.value = "CARD";
       updatePaymentUI();
+      updateModalTotal();
     }
 
     function closeModal(reset = false) {
@@ -947,6 +990,8 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
     }
 
     if(paySelect) paySelect.addEventListener("change", updatePaymentUI);
+    const qtySelectEl = orderForm ? orderForm.querySelector('select[name="Quantity"]') : null;
+    if (qtySelectEl) qtySelectEl.addEventListener("change", updateModalTotal);
 
     // --- LOGIQUE D'ENVOI ---
     if(orderForm) {
