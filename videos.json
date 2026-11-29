@@ -3,6 +3,31 @@
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
+      "id": "T5iBQs9_KZA",
+      "type": "longform",
+      "title": "Bitcoin Back Above $60K: Tonight's Double Close Decides",
+      "date": "2026-11-29",
+      "duration": "9:25",
+      "durationISO": "PT9M25S",
+      "url": "https://www.youtube.com/watch?v=T5iBQs9_KZA",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/T5iBQs9_KZA",
+      "thumbnail": "https://i.ytimg.com/vi/T5iBQs9_KZA/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Bitcoin pierced its $58,700 line to a $58,179 low on Sunday morning, then reclaimed $60,000 in price (afternoon snapshot $60,554, high $60,928) - in price only, after a second straight close below $60,000 at $59,315.85 on Nov 28",
+          "Cardano pierced its $0.14245 floor intraday to $0.13983 but held its $0.139 base and recovered the floor in price; Ether touched its $1,606.35 support zone (low $1,601.01) and bounced to $1,670.22",
+          "Tonight the weekly close AND the November monthly close land at the same time and grade every pierce and recovery of the day; Fear and Greed at 11 (extreme fear)",
+          "Full Power 5 TA revisiting the levels coin by coin - ADA, ETH, SOL, XRP, BTC; not a promo day"
+        ],
+        "fr": [
+          "Bitcoin a perce sa ligne de 58 700 $ jusqu a un creux de 58 179 $ dimanche matin, puis repris 60 000 $ en prix (snapshot d apres-midi 60 554 $, haut 60 928 $) - en prix seulement, apres une 2e cloture de suite sous 60 000 $ a 59 315,85 $ le 28 nov.",
+          "Cardano a perce son plancher de 0,14245 $ en intrajournalier a 0,13983 $ mais tenu sa base de 0,139 $ et recupere le plancher en prix; Ether a touche sa zone de support de 1 606,35 $ (creux 1 601,01 $) et rebondi a 1 670,22 $",
+          "Ce soir, la cloture hebdomadaire ET la cloture mensuelle de novembre tombent en meme temps et notent chaque percee et chaque recuperation du jour; Fear and Greed a 11 (peur extreme)",
+          "TA Power 5 complet en revisite des niveaux, coin par coin - ADA, ETH, SOL, XRP, BTC; pas un jour promo"
+        ]
+      }
+    },
+    {
       "id": "MYOFQuGsVJo",
       "type": "longform",
       "title": "Bitcoin's Worst ETF Month: $5.78B Out, Weekly Close Next",
