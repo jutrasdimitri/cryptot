@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1210,6 +1210,21 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "aM2G8E9evNc",
+      "type": "short",
+      "title": "Bitcoin's 2nd Close Under $60K: Weekly Close Next",
+      "date": "2026-11-29",
+      "duration": "0:54",
+      "durationISO": "PT54S",
+      "url": "https://youtube.com/shorts/aM2G8E9evNc",
+      "thumbnail": "https://i.ytimg.com/vi/aM2G8E9evNc/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Daily closes of Nov 28 verified (CryptoT TA Nov 29, TradingView/Coinbase): BTC close $59,315.85 -0.91% (second straight close below $60,000); ADA close $0.14561 -1.81% (fifth straight close above its $0.14245 floor); ETH close $1,645.85 -0.90% (fourth failed repair under $1,709.48); daily WaveTrend crosses faded and flipped down intraday Nov 29; Fear and Greed 11 (extreme fear)."
         ]
       }
     },
