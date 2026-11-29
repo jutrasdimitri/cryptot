@@ -439,7 +439,7 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
       <div class="relative group">
         <div class="absolute -inset-1 bg-gradient-to-r from-[#F7931A] to-yellow-600 rounded-lg blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
         <div class="relative bg-black border border-[#F7931A]/30 p-2">
-          <img src="btc-funny-hoodie.jpg" alt="Bitcoin Funny Hoodie" class="w-full h-[600px] object-cover object-top shadow-2xl">
+          <img src="btc-funny-hoodie.jpg" alt="Bitcoin Funny Hoodie" class="w-full h-auto object-contain shadow-2xl">
         </div>
       </div>
 
@@ -609,6 +609,18 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
         </div>
 
         <div>
+          <label class="block text-gray-400 text-xs mb-1 uppercase">Payment Method</label>
+          <select id="paymentSelect" name="PaymentMethod" class="w-full bg-black border border-gray-700 text-white p-3 focus:border-brand-green">
+            <option value="CARD">Card / Apple Pay / Google Pay</option>
+            <option value="INTERAC">Interac e-Transfer</option>
+            <option value="BTC">Bitcoin (BTC)</option>
+            <option value="ETH">Ethereum (ETH)</option>
+            <option value="ADA">Cardano (ADA)</option>
+            <option value="XRP">XRP</option>
+            <option value="SOL">Solana (SOL)</option>
+          </select>
+        </div>
+        <div>
           <label class="block text-gray-400 text-xs mb-1 uppercase">Email</label>
           <input type="email" name="Email" required class="w-full bg-black border border-gray-700 text-white p-3 focus:border-brand-green">
         </div>
@@ -628,18 +640,6 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
 
         <button id="submitBtn" type="submit" class="w-full py-4 bg-brand-green text-black font-bold text-lg hover:bg-white transition-all uppercase font-orbitron tracking-wider mt-4">PAYER / PAY NOW</button>
 
-        <div>
-          <label class="block text-gray-400 text-xs mb-1 uppercase">Payment Method</label>
-          <select id="paymentSelect" name="PaymentMethod" class="w-full bg-black border border-gray-700 text-white p-3 focus:border-brand-green">
-            <option value="CARD">Card / Apple Pay / Google Pay</option>
-            <option value="INTERAC">Interac e-Transfer</option>
-            <option value="BTC">Bitcoin (BTC)</option>
-            <option value="ETH">Ethereum (ETH)</option>
-            <option value="ADA">Cardano (ADA)</option>
-            <option value="XRP">XRP</option>
-            <option value="SOL">Solana (SOL)</option>
-          </select>
-        </div>
 
         
    
