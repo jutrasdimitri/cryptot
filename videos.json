@@ -3,6 +3,31 @@
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
+      "id": "s91vXCYkjKw",
+      "type": "longform",
+      "title": "Power 5 Weekly TA: November's Monthly Close Is Tonight",
+      "date": "2026-11-30",
+      "duration": "9:54",
+      "durationISO": "PT9M54S",
+      "url": "https://www.youtube.com/watch?v=s91vXCYkjKw",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/s91vXCYkjKw",
+      "thumbnail": "https://i.ytimg.com/vi/s91vXCYkjKw/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Monday's Power 5 weekly technical analysis edition: the week of November 23 closed red across the board - Bitcoin missed $60,000 by $61 on Sunday, closing at $59,938.80",
+          "Cardano kept its $0.14245 floor for a sixth straight close but lost its daily momentum cross; Ether printed a fresh bullish RSI divergence after another failed repair below $1,709.48; Solana's deep support stayed intact and XRP's range survived the week",
+          "Tonight November's monthly candle closes and grades the whole month - Fear and Greed at 19 (extreme fear)",
+          "Full Power 5 TA coin by coin - ADA, ETH, SOL, XRP, BTC; promo day: the Power 5 Complete Edition guide segment is in the video"
+        ],
+        "fr": [
+          "Edition TA hebdomadaire du lundi : la semaine du 23 novembre a cloture dans le rouge partout - Bitcoin a manque 60 000 $ par 61 $ dimanche, cloture a 59 938,80 $",
+          "Cardano a tenu son plancher de 0,14245 $ pour une 6e cloture de suite mais perdu son croisement de momentum quotidien; Ether a imprime une nouvelle divergence RSI haussiere apres un autre echec de reparation sous 1 709,48 $; le support profond de Solana est reste intact et le range de XRP a survecu a la semaine",
+          "Ce soir, la bougie mensuelle de novembre cloture et note tout le mois - Fear and Greed a 19 (peur extreme)",
+          "TA Power 5 complet, coin par coin - ADA, ETH, SOL, XRP, BTC; jour promo : segment du guide Power 5 Complete Edition dans la video"
+        ]
+      }
+    },
+    {
       "id": "T5iBQs9_KZA",
       "type": "longform",
       "title": "Bitcoin Back Above $60K: Tonight's Double Close Decides",
