@@ -3,6 +3,31 @@
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
+      "id": "bj2HA9uxXrs",
+      "type": "longform",
+      "title": "Bitcoin Back Above $60K — But ETFs Just Lost a Record $6.2B",
+      "date": "2026-12-01",
+      "duration": "10:31",
+      "durationISO": "PT10M31S",
+      "url": "https://www.youtube.com/watch?v=bj2HA9uxXrs",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/bj2HA9uxXrs",
+      "thumbnail": "https://i.ytimg.com/vi/bj2HA9uxXrs/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "December opens with Bitcoin back above $60,000 in price after November's worst month since June 2022 - but the spot ETFs just closed a record $6.2 billion month of outflows",
+          "Cardano leads the Power 5 bounce: MiCA whitepaper editor launch, DeFi TVL at a 3-month high, and the $0.14245 floor held for a seventh straight close",
+          "Bitcoin and Ether levels: BTC ceiling at $61,946.17, ETH repair line at $1,709.48 - tonight's close grades the bounce",
+          "Leverage is returning faster than price - Fear and Greed at 12 (extreme fear)"
+        ],
+        "fr": [
+          "Decembre ouvre avec Bitcoin de retour au-dessus de 60 000 $ en prix apres le pire mois depuis juin 2022 - mais les ETF spot viennent de clore un mois record de sorties de 6,2 G$",
+          "Cardano mene le rebond Power 5 : lancement de l'editeur de livre blanc MiCA, TVL DeFi a un sommet de 3 mois, plancher de 0,14245 $ tenu pour une 7e cloture de suite",
+          "Niveaux Bitcoin et Ether : plafond BTC a 61 946,17 $, ligne de reparation ETH a 1 709,48 $ - la cloture de ce soir note le rebond",
+          "Le levier revient plus vite que le prix - Fear and Greed a 12 (peur extreme)"
+        ]
+      }
+    },
+    {
       "id": "s91vXCYkjKw",
       "type": "longform",
       "title": "Power 5 Weekly TA: November's Monthly Close Is Tonight",
