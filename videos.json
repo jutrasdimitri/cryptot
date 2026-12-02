@@ -3,6 +3,31 @@
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
+      "id": "oQs1-KSqFwE",
+      "type": "longform",
+      "title": "Bitcoin's ETF Streak Hits 10 Days: The Rebound Fades",
+      "date": "2026-12-02",
+      "duration": "10:30",
+      "durationISO": "PT10M30S",
+      "url": "https://www.youtube.com/watch?v=oQs1-KSqFwE",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/oQs1-KSqFwE",
+      "thumbnail": "https://i.ytimg.com/vi/oQs1-KSqFwE/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Bitcoin poked above $60,000 again on Dec 2, then faded toward $59,400 as the spot BTC ETF outflow streak hit ten straight days at $314 million on Dec 1, about $4.2 billion across the streak",
+          "Ether fund selling nearly stopped at -$0.5 million and futures open interest cooled by choice, down 2.4 percent to $107 billion",
+          "Second story: the strategic Bitcoin reserve bill H.R. 8957 sits on the House calendar with a 20-year lock, no floor vote scheduled",
+          "Power 5 levels: BTC ceiling $61,946.17, ETH repair line $1,709.48, ADA floor $0.14245 held in price - Fear and Greed at 12"
+        ],
+        "fr": [
+          "Bitcoin a depasse 60 000 $ en prix le 2 dec. puis s est efface vers 59 400 $ pendant que la serie de sorties des ETF BTC spot atteint dix seances de suite a 314 M$ le 1er dec., environ 4,2 G$ sur la serie",
+          "La vente des fonds Ether s est presque arretee a -0,5 M$ et l interet ouvert des futures s est degonfle par choix, -2,4 % a 107 G$",
+          "Deuxieme histoire : le projet de loi de reserve strategique Bitcoin H.R. 8957 au calendrier de la Chambre, verrou de 20 ans, aucun vote prevu",
+          "Niveaux Power 5 : plafond BTC 61 946,17 $, ligne de reparation ETH 1 709,48 $, plancher ADA 0,14245 $ tenu en prix - Fear and Greed a 12"
+        ]
+      }
+    },
+    {
       "id": "bj2HA9uxXrs",
       "type": "longform",
       "title": "Bitcoin Back Above $60K — But ETFs Just Lost a Record $6.2B",
