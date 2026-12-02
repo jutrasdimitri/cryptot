@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1285,6 +1285,21 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "n4DYhCiZQSs",
+      "type": "short",
+      "title": "Bitcoin Hit $61,437, Then Closed Under $60K",
+      "date": "2026-12-02",
+      "duration": "1:00",
+      "durationISO": "PT60S",
+      "url": "https://youtube.com/shorts/n4DYhCiZQSs",
+      "thumbnail": "https://i.ytimg.com/vi/n4DYhCiZQSs/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Daily closes of Dec 1 verified (CryptoT TA Dec 2, TradingView/Coinbase): BTC close $59,626.54 +0.15% (fifth straight close below $60,000; high $61,437.66); ADA close $0.14816 +0.69% (eighth straight close above its $0.14245 floor); ETH close $1,661.60 -0.11%; Fear and Greed 12 (extreme fear)."
         ]
       }
     },
