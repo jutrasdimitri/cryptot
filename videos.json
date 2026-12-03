@@ -1314,6 +1314,24 @@
       }
     },
     {
+      "id": "ZEJaWCWZc7s",
+      "type": "short",
+      "title": "BREAKING: 1 APE Turned Into $9.9M in ApeChain Exploit",
+      "date": "2026-12-02",
+      "duration": "0:46",
+      "durationISO": "PT46S",
+      "url": "https://youtube.com/shorts/ZEJaWCWZc7s",
+      "thumbnail": "https://i.ytimg.com/vi/ZEJaWCWZc7s/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Breaking Dec 2, 2026: ApeChain exploit - attacker inflated 1 APE into about 268M via a native yield bug, bridged 138M APE to Ethereum unlocking about $9.87M from ApeCoin staking; APE fell about 18%; chain paused; 10% bounty offered."
+        ],
+        "fr": [
+          "Breaking 2 dec. 2026 : exploit ApeChain - un attaquant a gonfle 1 APE en environ 268M via un bug de rendement natif, transfere 138M d APE vers Ethereum debloquant environ 9,87 millions $ du staking ApeCoin; APE en baisse d environ 18 %; chaine en pause; prime de 10 % offerte."
+        ]
+      }
+    },
+    {
       "id": "pAsKrpPi5r8",
       "type": "short",
       "title": "What Is Support? The Floor That Keeps Holding",
