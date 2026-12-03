@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1310,6 +1310,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "ixxt2fhcTvc",
+      "type": "short",
+      "title": "BREAKING: Solana Falls 7.9% in One Day as Bitcoin Slides",
+      "date": "2026-12-03",
+      "duration": "0:39",
+      "durationISO": "PT39S",
+      "url": "https://youtube.com/shorts/ixxt2fhcTvc",
+      "thumbnail": "https://i.ytimg.com/vi/ixxt2fhcTvc/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Breaking Dec 3, 2026: Solana fell 7.9% in one day from about $73 to about $67 as Bitcoin slid in the same sell-off; SOL fell hardest of the Power 5; ten straight days of Bitcoin fund outflows; Fed decision Dec 9."
+        ],
+        "fr": [
+          "Breaking 3 dec. 2026 : Solana a chute de 7,9 % en un jour, d environ 73 $ a environ 67 $, Bitcoin glissant dans la meme vente; SOL a chute le plus fort des Power 5; dix jours de sorties des fonds Bitcoin; decision de la Fed le 9 dec."
         ]
       }
     },
