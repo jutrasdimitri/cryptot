@@ -3,6 +3,31 @@
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
+      "id": "zMgCB8HwWKE",
+      "type": "longform",
+      "title": "Bitcoin Crashed to $50,730: The Quantum Scare, Explained",
+      "date": "2026-12-03",
+      "duration": "10:13",
+      "durationISO": "PT10M13S",
+      "url": "https://www.youtube.com/watch?v=zMgCB8HwWKE",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/zMgCB8HwWKE",
+      "thumbnail": "https://i.ytimg.com/vi/zMgCB8HwWKE/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Bitcoin crashed to $50,730 on Dec 3, its lowest since August 2024, after an NSA post-quantum migration warning that never named Bitcoin - $1.8 billion in leveraged bets were wiped out in 24 hours, 90 percent of them longs",
+          "The joint NSA, CISA and White House statement said the discoveries do not present an immediate and widespread threat, and nothing made public showed Bitcoin security had been broken",
+          "The 10-day spot BTC ETF outflow streak quietly ended with $190.2 million coming in on Dec 2, IBIT leading at $221.5 million",
+          "Power 5 levels: every floor broke in price - BTC deep support $55,106, ADA floor $0.14245 and double-bottom base $0.139, ETH support $1,606.35 - tonight the close decides - Fear and Greed at 13"
+        ],
+        "fr": [
+          "Bitcoin s est effondre a 50 730 $ le 3 dec., son plus bas depuis aout 2024, apres un avertissement de migration post-quantique de la NSA qui ne nommait jamais Bitcoin - 1,8 G$ de paris a levier effaces en 24 h, 90 % de longs",
+          "La declaration conjointe NSA, CISA et Maison-Blanche dit que les decouvertes ne presentent aucune menace immediate et generalisee, et rien de public ne montre que la securite de Bitcoin a ete brisee",
+          "La serie de 10 jours de sorties des ETF BTC spot a pris fin en silence avec 190,2 M$ d entrees le 2 dec., IBIT en tete a 221,5 M$",
+          "Niveaux Power 5 : tous les planchers casses en prix - support profond BTC 55 106 $, plancher ADA 0,14245 $ et base double bottom 0,139 $, support ETH 1 606,35 $ - la cloture de ce soir decide - Fear and Greed a 13"
+        ]
+      }
+    },
+    {
       "id": "oQs1-KSqFwE",
       "type": "longform",
       "title": "Bitcoin's ETF Streak Hits 10 Days: The Rebound Fades",
