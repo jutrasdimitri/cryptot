@@ -3,6 +3,31 @@
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
+      "id": "pVF0PbZuW6A",
+      "type": "longform",
+      "title": "Bitcoin Broke Below $50,000: First Time Since 2024",
+      "date": "2026-12-04",
+      "duration": "9:50",
+      "durationISO": "PT9M50S",
+      "url": "https://www.youtube.com/watch?v=pVF0PbZuW6A",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/pVF0PbZuW6A",
+      "thumbnail": "https://i.ytimg.com/vi/pVF0PbZuW6A/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Bitcoin broke below $50,000 on Dec 4 for the first time since August 2024, hours after the morning low stopped at $50,001 - the intraday low on Coinbase was $49,048.78",
+          "Spot Bitcoin ETFs lost $715.6 million on Dec 3 (IBIT -$420.4M, FBTC -$203.6M), one day after a $190.2M inflow ended the outflow streak - liquidations ran near $987 million in 24 hours",
+          "The November jobs report missed by 92,000 (-6,000 vs +86,000 expected) and did not lift crypto - stocks fell with it, Nasdaq about -2 percent, Nvidia down more than 8 percent",
+          "Tonight closes grade three lines: Bitcoin at $50,000, Cardano at $0.139 (kill switch $0.1385), Ether at $1,535.37 - Fear and Greed at 6, extreme fear"
+        ],
+        "fr": [
+          "Bitcoin a casse sous 50 000 $ le 4 dec. pour la premiere fois depuis aout 2024, quelques heures apres un creux matinal a 50 001 $ - creux Coinbase 49 048,78 $",
+          "Les ETF Bitcoin spot ont perdu 715,6 M$ le 3 dec. (IBIT -420,4 M$, FBTC -203,6 M$), un jour apres une entree de 190,2 M$ qui avait clos la serie de sorties - liquidations pres de 987 M$ en 24 h",
+          "Le rapport d emploi de novembre a manque de 92 000 (-6 000 vs +86 000 attendus) sans secourir la crypto - les actions ont baisse avec elle, Nasdaq environ -2 %, Nvidia -8 % et plus",
+          "Les clotures de ce soir notent trois lignes : Bitcoin a 50 000 $, Cardano a 0,139 $ (kill switch 0,1385 $), Ether a 1 535,37 $ - Fear and Greed a 6, peur extreme"
+        ]
+      }
+    },
+    {
       "id": "zMgCB8HwWKE",
       "type": "longform",
       "title": "Bitcoin Crashed to $50,730: The Quantum Scare, Explained",
