@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1335,6 +1335,21 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "NIMdC6KEKE4",
+      "type": "short",
+      "title": "Bitcoin Touched $50,001: Fear at 6, RSI at 16",
+      "date": "2026-12-04",
+      "duration": "0:59",
+      "durationISO": "PT59S",
+      "url": "https://youtube.com/shorts/NIMdC6KEKE4",
+      "thumbnail": "https://i.ytimg.com/vi/NIMdC6KEKE4/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Bitcoin touched $50,001 this morning (Dec 4), one dollar above the round number; yesterday at the close Bitcoin closed at $52,753 with a long lower wick (buyers defended the lows, low $50,727). This morning: BTC -4.03%, ETH -4.10%, ADA -2.03% on the day (Coinbase, CryptoT TA Dec 4). Fear and Greed 6 (extreme fear, from 13), corroborated by TradingView/CryptoBriefing and CoinLab; Bitcoin daily RSI 16, deeply oversold. Spot Bitcoin ETFs saw $715.6M of net outflows on Dec 3."
         ]
       }
     },
