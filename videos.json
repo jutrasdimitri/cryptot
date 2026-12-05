@@ -3,6 +3,31 @@
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
+      "id": "hp2NjNDqJyk",
+      "type": "longform",
+      "title": "Bitcoin's Record $5B Capitulation: Sunday Decides",
+      "date": "2026-12-05",
+      "duration": "9:49",
+      "durationISO": "PT9M49S",
+      "url": "https://www.youtube.com/watch?v=hp2NjNDqJyk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/hp2NjNDqJyk",
+      "thumbnail": "https://i.ytimg.com/vi/hp2NjNDqJyk/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Bitcoin closed Dec 4 at $45,429, down 13.9% - below its CVDD floor near $49,316 for the first time since 2010 - and holders realized a record $5.01 billion in losses",
+          "This morning Bitcoin dipped to $40,810 and Ether to $1,242, then both bounced - liquidations ran about $3.62 billion in 24 hours",
+          "Spot Bitcoin ETFs lost another $535.6 million on Dec 4, about $1.8 billion in five days - Fear and Greed at 9, extreme fear",
+          "Cardano's double bottom is dead - the kill switch at $0.1385 was triggered - and Sunday's weekly close is now the verdict for the Power 5 levels"
+        ],
+        "fr": [
+          "Bitcoin a clos le 4 dec. a 45 429 $, en baisse de 13,9 % - sous son plancher CVDD pres de 49 316 $ pour la premiere fois depuis 2010 - et les detenteurs ont realise un record de 5,01 milliards $ de pertes",
+          "Ce matin, Bitcoin a plonge a 40 810 $ et Ether a 1 242 $, puis les deux ont rebondi - liquidations pres de 3,62 milliards $ en 24 heures",
+          "Les ETF Bitcoin spot ont perdu 535,6 M$ de plus le 4 dec., environ 1,8 milliard $ en cinq jours - Fear and Greed a 9, peur extreme",
+          "Le double creux de Cardano est mort - le kill switch a 0,1385 $ a ete declenche - et la cloture hebdomadaire de dimanche est maintenant le verdict pour les niveaux Power 5"
+        ]
+      }
+    },
+    {
       "id": "2ChNpqsvqGI",
       "type": "longform",
       "title": "On That Day: Bitcoin Crossed $100,000 | Full Price Story",
