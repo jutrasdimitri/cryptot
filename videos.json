@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1360,6 +1360,21 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "p860gs8eTJU",
+      "type": "short",
+      "title": "Bitcoin Closed Below Its Floor: Record $5B Capitulation",
+      "date": "2026-12-05",
+      "duration": "0:59",
+      "durationISO": "PT59S",
+      "url": "https://youtube.com/shorts/p860gs8eTJU",
+      "thumbnail": "https://i.ytimg.com/vi/p860gs8eTJU/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 4, Coinbase), Bitcoin closed at $45,429, down 13.9 percent, below its CVDD floor for the first time on record; Ether closed at $1,414, down 12.3 percent; Cardano closed at $0.1216, down 13.5 percent, below its $0.1385 vital line (double bottom invalidated). Glassnode: holders realized about $5B in losses, a record capitulation. This morning: first 4-hour bullish divergences in weeks, BTC daily RSI 12.7 at the close."
         ]
       }
     },
