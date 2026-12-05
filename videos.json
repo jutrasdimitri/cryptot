@@ -3,6 +3,31 @@
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
+      "id": "2ChNpqsvqGI",
+      "type": "longform",
+      "title": "On That Day: Bitcoin Crossed $100,000 | Full Price Story",
+      "date": "2026-12-05",
+      "duration": "11:02",
+      "durationISO": "PT11M2S",
+      "url": "https://www.youtube.com/watch?v=2ChNpqsvqGI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/2ChNpqsvqGI",
+      "thumbnail": "https://i.ytimg.com/vi/2ChNpqsvqGI/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "On December 5, 2024, Bitcoin crossed $100,000 for the first time (CoinDesk index: $100,000 at 9:33 p.m. EST on December 4; peak $103,633.70) - episode one of On That Day, the series that revisits the dates that made crypto history",
+          "The full price story: the first exchange rate of 1,309 BTC for $1 (October 5, 2009), the 10,000 BTC pizza (May 22, 2010, worth $1 billion at $100K), $1 parity in 2011, $1,000 in 2013 and the Mt. Gox winter",
+          "$10,000 in November 2017, the $19,783 peak and the -84% crypto winter; the 2021 laser eyes (#LaserRayUntil100K) and the $69,000 peak that stopped short",
+          "The FTX collapse below $16,000, the spot Bitcoin ETFs (January 2024), the fourth halving - and where Bitcoin stands today, December 3, 2026: all-time high above $126,000 in October 2025, now back in the low $50,000s"
+        ],
+        "fr": [
+          "Le 5 decembre 2024, Bitcoin a franchi 100 000 $ pour la premiere fois (indice CoinDesk : 100 000 $ a 21 h 33 HE le 4 decembre; sommet 103 633,70 $) - episode un de On That Day, la serie qui revisite les dates qui ont fait l histoire crypto",
+          "Toute l histoire des prix : le premier taux de change de 1 309 BTC pour 1 $ (5 octobre 2009), la pizza a 10 000 BTC (22 mai 2010, valeur 1 milliard $ a 100K), la parite a 1 $ en 2011, 1 000 $ en 2013 et l hiver Mt. Gox",
+          "10 000 $ en novembre 2017, le sommet a 19 783 $ et l hiver crypto de -84 %; les yeux laser de 2021 (#LaserRayUntil100K) et le sommet a 69 000 $ qui s est arrete court",
+          "L effondrement FTX sous 16 000 $, les ETF Bitcoin spot (janvier 2024), le quatrieme halving - et ou en est Bitcoin aujourd hui, 3 decembre 2026 : sommet historique au-dessus de 126 000 $ en octobre 2025, de retour dans les bas 50 000 $"
+        ]
+      }
+    },
+    {
       "id": "pVF0PbZuW6A",
       "type": "longform",
       "title": "Bitcoin Broke Below $50,000: First Time Since 2024",
