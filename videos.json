@@ -3,6 +3,31 @@
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
+      "id": "ma3BYs0alEI",
+      "type": "longform",
+      "title": "Bitcoin Squeezed to $47K: Tonight's Weekly Close Decides",
+      "date": "2026-12-06",
+      "duration": "9:44",
+      "durationISO": "PT9M44S",
+      "url": "https://www.youtube.com/watch?v=ma3BYs0alEI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ma3BYs0alEI",
+      "thumbnail": "https://i.ytimg.com/vi/ma3BYs0alEI/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Bitcoin jumped 13% this morning to $47,314 as about $115 million in short positions were wiped out in 15 minutes - a textbook short squeeze after the record capitulation week",
+          "Yesterday's close held the capitulation lows: Cardano closed green at $0.1221, Bitcoin at $43,021, Ether at $1,328 - and the Fear and Greed index still sits at 8, extreme fear",
+          "What a squeeze proves and what it does not: forced buying is not new demand - tonight's weekly close grades whether the squeeze becomes a repair",
+          "Power 5 levels for tonight: Bitcoin above $45,429 starts the repair, Cardano's first repair step is a close above $0.13203, with the $0.11014 low still holding"
+        ],
+        "fr": [
+          "Bitcoin a bondi de 13 % ce matin a 47 314 $ alors qu'environ 115 millions $ de positions shorts ont ete liquidees en 15 minutes - un short squeeze classique apres la semaine de capitulation record",
+          "La cloture d'hier a tenu les creux de capitulation : Cardano a ferme vert a 0,1221 $, Bitcoin a 43 021 $, Ether a 1 328 $ - et le Fear and Greed reste a 8, peur extreme",
+          "Ce qu'un squeeze prouve et ne prouve pas : l'achat force n'est pas une demande nouvelle - la cloture hebdomadaire de ce soir decide si le squeeze devient une reparation",
+          "Niveaux Power 5 pour ce soir : Bitcoin au-dessus de 45 429 $ commence la reparation, le premier pas de Cardano est une cloture au-dessus de 0,13203 $, le creux de 0,11014 $ tenant toujours"
+        ]
+      }
+    },
+    {
       "id": "hp2NjNDqJyk",
       "type": "longform",
       "title": "Bitcoin's Record $5B Capitulation: Sunday Decides",
