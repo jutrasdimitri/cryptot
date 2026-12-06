@@ -3,6 +3,31 @@
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
+      "id": "cV65BuvCTSg",
+      "type": "longform",
+      "title": "The Four Men Who Built XRP | Power 5 Founders #4",
+      "date": "2026-12-06",
+      "duration": "12:24",
+      "durationISO": "PT12M24S",
+      "url": "https://www.youtube.com/watch?v=cV65BuvCTSg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/cV65BuvCTSg",
+      "thumbnail": "https://i.ytimg.com/vi/cV65BuvCTSg/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Ripple founders biography: who founded XRP - Jed McCaleb, David Schwartz, Chris Larsen and the almost unseen Arthur Britto",
+          "RipplePay in 2004, the ledger built without mining, the founder who left to build a rival, and the escrow written in code",
+          "The five-year court fight against the SEC, told straight in plain language, with the receipts on screen",
+          "Power 5 Founders episode 4 - next episode: the finale, Bitcoin and Satoshi Nakamoto"
+        ],
+        "fr": [
+          "Biographie des fondateurs de Ripple : qui a fonde XRP - Jed McCaleb, David Schwartz, Chris Larsen et Arthur Britto, presque jamais vu",
+          "RipplePay en 2004, le registre construit sans minage, le fondateur parti batir un rival, et l'escrow ecrit en code",
+          "Le combat judiciaire de cinq ans contre la SEC, raconte droit en langage clair, avec les preuves a l'ecran",
+          "Power 5 Founders episode 4 - prochain episode : la finale, Bitcoin et Satoshi Nakamoto"
+        ]
+      }
+    },
+    {
       "id": "ma3BYs0alEI",
       "type": "longform",
       "title": "Bitcoin Squeezed to $47K: Tonight's Weekly Close Decides",
