@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1460,6 +1460,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "Efi7lENHY3k",
+      "type": "short",
+      "title": "Bitcoin Rebounds 19% From $40.8K: First Wall Ahead",
+      "date": "2026-12-07",
+      "duration": "1:06",
+      "durationISO": "PT1M6S",
+      "url": "https://youtube.com/shorts/Efi7lENHY3k",
+      "thumbnail": "https://i.ytimg.com/vi/Efi7lENHY3k/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 6, Coinbase), Bitcoin closed at $46,390, up 7.8 percent; Ether at $1,431, up 7.7 percent; Cardano at $0.12893, up 5.6 percent - all three reclaimed their December 4 closes. Weekly close still -22.6% for Bitcoin. This morning: BTC tests $48,544, $50,000 wall above."
+        ],
+        "fr": [
+          "Hier a la cloture (6 dec., Coinbase), Bitcoin a ferme a 46 390 $, +7,8 %; Ether a 1 431 $, +7,7 %; Cardano a 0,12893 $, +5,6 % - les trois ont repris leurs clotures du 4 decembre. Cloture hebdo toujours a -22,6 % pour Bitcoin. Ce matin : BTC teste 48 544 $, mur des 50 000 $ au-dessus."
         ]
       }
     },
