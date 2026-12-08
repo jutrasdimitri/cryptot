@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1485,6 +1485,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "t7hf1AIV9d4",
+      "type": "short",
+      "title": "Fed Decides Tomorrow: Crypto Just Hit Its First Wall",
+      "date": "2026-12-08",
+      "duration": "1:03",
+      "durationISO": "PT1M3S",
+      "url": "https://youtube.com/shorts/t7hf1AIV9d4",
+      "thumbnail": "https://i.ytimg.com/vi/t7hf1AIV9d4/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 7, Coinbase), Bitcoin closed at $47,399, up 2.2 percent; Ether at $1,442, up 0.8 percent; Cardano at $0.129, up 0.2 percent - no repair level reclaimed, yet the daily WaveTrend crossed up on all three. Tomorrow: Fed decision, quarter-point hike priced at about 95 percent, the 2027 dot plot is the real test."
+        ],
+        "fr": [
+          "Hier a la cloture (7 dec., Coinbase), Bitcoin a ferme a 47 399 $, +2,2 %; Ether a 1 442 $, +0,8 %; Cardano a 0,129 $, +0,2 % - aucun niveau de reparation repris, mais le WaveTrend quotidien a croise a la hausse chez les trois. Demain : decision de la Fed, hausse d'un quart de point pricee a environ 95 %, le dot plot 2027 est le vrai test."
         ]
       }
     },
