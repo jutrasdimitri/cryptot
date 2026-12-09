@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1510,6 +1510,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "JP3PXqjISCU",
+      "type": "short",
+      "title": "Fed Day: Bitcoin Pushes While Cardano Lags",
+      "date": "2026-12-09",
+      "duration": "1:04",
+      "durationISO": "PT1M4S",
+      "url": "https://youtube.com/shorts/JP3PXqjISCU",
+      "thumbnail": "https://i.ytimg.com/vi/JP3PXqjISCU/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Fed decision day. Yesterday at the close (Dec 8, Coinbase), all three majors paused in red: Bitcoin closed at $47,284, down 0.2 percent; Ether at $1,428, down 1.0 percent, holding just above $1,414; Cardano at $0.128, down 1.2 percent, the weakest of the three - but none lost the floors reclaimed on December 6. This morning Bitcoin pushed above $48,000 while Cardano's short-term momentum slipped below zero. The Fed decision at 2 p.m. ET and its 2027 rate map will judge tonight's close."
+        ],
+        "fr": [
+          "Jour de decision de la Fed. Hier a la cloture (8 dec., Coinbase), les trois majeurs ont pause dans le rouge : Bitcoin a ferme a 47 284 $, -0,2 %; Ether a 1 428 $, -1,0 %, tenant juste au-dessus de 1 414 $; Cardano a 0,128 $, -1,2 %, le plus faible des trois - mais aucun n'a perdu les planchers repris le 6 decembre. Ce matin, Bitcoin a pousse au-dessus de 48 000 $ pendant que le momentum court terme de Cardano glissait sous zero. La decision de la Fed a 14 h HE et sa carte des taux 2027 jugeront la cloture de ce soir."
         ]
       }
     },
