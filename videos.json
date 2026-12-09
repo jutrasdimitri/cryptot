@@ -28,6 +28,31 @@
       }
     },
     {
+      "id": "xu9mP0gGVgo",
+      "type": "longform",
+      "title": "Bitcoin Took $50K Before the Fed: Tonight's Close Decides",
+      "date": "2026-12-09",
+      "duration": "8:35",
+      "durationISO": "PT8M35S",
+      "url": "https://www.youtube.com/watch?v=xu9mP0gGVgo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/xu9mP0gGVgo",
+      "thumbnail": "https://i.ytimg.com/vi/xu9mP0gGVgo/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Bitcoin squeezed back above $50,000 this morning - the first trade there since December 4 - near $50,640 by 10:12 a.m., about 24% above Saturday's $40,811 low",
+          "Roughly $380 million of positions were liquidated, most of them shorts, and U.S. spot Bitcoin ETFs took in about $632 million over Monday and Tuesday",
+          "Yesterday's closes told the opposite half: a first red day (Bitcoin $47,284, Ether $1,428, Cardano $0.128) with every floor reclaimed on December 6 held",
+          "The Fed delivered the priced quarter-point hike to 4.00-4.25% and a 2027 dot plot at 4.6% - tonight's close above or below $50,000 grades the squeeze"
+        ],
+        "fr": [
+          "Bitcoin a repris 50 000 $ ce matin en squeeze - premier passage depuis le 4 decembre - pres de 50 640 $ a 10 h 12, environ 24 % au-dessus du creux de samedi a 40 811 $",
+          "Environ 380 M$ de positions liquidees, surtout des shorts, et les ETF Bitcoin spot americains ont recu environ 632 M$ lundi et mardi",
+          "Les clotures d'hier racontaient l'autre moitie : un premier jour rouge (Bitcoin 47 284 $, Ether 1 428 $, Cardano 0,128 $) avec chaque plancher repris le 6 decembre tenu",
+          "La Fed a livre la hausse pricee d'un quart de point a 4,00-4,25 % et un dot plot 2027 a 4,6 % - la cloture de ce soir au-dessus ou en dessous de 50 000 $ grade le squeeze"
+        ]
+      }
+    },
+    {
       "id": "TpCIL3ZiCUs",
       "type": "longform",
       "title": "Fed Eve: Crypto's Rebound Hit Its First Wall",
