@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1535,6 +1535,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "T0zrPIAJj90",
+      "type": "short",
+      "title": "Bitcoin Took $50K — Then the Fed Tested It",
+      "date": "2026-12-10",
+      "duration": "0:58",
+      "durationISO": "PT58S",
+      "url": "https://youtube.com/shorts/T0zrPIAJj90",
+      "thumbnail": "https://i.ytimg.com/vi/T0zrPIAJj90/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "The Fed verdict is in. Yesterday at the close (Dec 9, Coinbase), Bitcoin closed at $50,439, up 6.7 percent - its first close above $50,000 in this rebound. Then the Fed raised its rate by a quarter point to 4.00-4.25 percent, unanimously, and its 2027 rate map jumped from 4.1 to 4.6 percent: more hikes pencilled in, not fewer. This morning the pullback is here: Bitcoin down 5.0 percent near $47,900, Ether down 3.3 percent, Cardano down 1.2 percent, the calmest of the three. A pullback only turns bad if tonight's close loses the daily average near $48,800."
+        ],
+        "fr": [
+          "Le verdict de la Fed est tombe. Hier a la cloture (9 dec., Coinbase), Bitcoin a ferme a 50 439 $, +6,7 % - sa premiere cloture au-dessus de 50 000 $ dans ce rebond. Puis la Fed a hausse son taux d'un quart de point a 4,00-4,25 %, a l'unanimite, et sa carte des taux 2027 est passee de 4,1 a 4,6 % : plus de hausses prevues, pas moins. Ce matin, le pullback est la : Bitcoin -5,0 % pres de 47 900 $, Ether -3,3 %, Cardano -1,2 %, le plus calme des trois. Un pullback ne tourne mal que si la cloture de ce soir perd la moyenne quotidienne pres de 48 800 $."
         ]
       }
     },
