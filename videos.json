@@ -28,6 +28,31 @@
       }
     },
     {
+      "id": "aufV3ETx1ys",
+      "type": "longform",
+      "title": "Bitcoin Missed the Rebound: Tonight's Floor Decides",
+      "date": "2026-12-11",
+      "duration": "11:09",
+      "durationISO": "PT11M9S",
+      "url": "https://www.youtube.com/watch?v=aufV3ETx1ys",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/aufV3ETx1ys",
+      "thumbnail": "https://i.ytimg.com/vi/aufV3ETx1ys/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Bitcoin dipped to $45,649 on December 11 - below its December 6 floor ($46,390.51) in intraday trading - while US stocks bounced and crypto did not follow",
+          "December 10 Coinbase closes handed the $50,000 wall back in full: Bitcoin $46,884 (-7.1%), Ether $1,448 (-4.1%), Cardano $0.12426 (-4.9%, a hair under its $0.12430 support)",
+          "Spot Bitcoin ETFs saw their first outflow in four sessions (~$41M on December 10) and ~$225M was liquidated in 24 hours; Fear and Greed at 5, extreme fear, third day",
+          "Tonight's closes grade the floors: above $46,391 the Bitcoin floor holds, below it the break is real - Cardano's thread is $0.12430, Ether's floor $1,414"
+        ],
+        "fr": [
+          "Bitcoin a plonge a 45 649 $ le 11 decembre - sous son plancher du 6 decembre (46 390,51 $) en intraday - pendant que les actions US rebondissaient sans la crypto",
+          "Les clotures Coinbase du 10 decembre ont rendu le mur des 50 000 $ au complet : Bitcoin 46 884 $ (-7,1 %), Ether 1 448 $ (-4,1 %), Cardano 0,12426 $ (-4,9 %, un cheveu sous son support de 0,12430 $)",
+          "Premier retrait des ETF Bitcoin spot en quatre seances (~41 M$ le 10 decembre) et ~225 M$ liquides en 24 h; Fear and Greed a 5, peur extreme, troisieme jour",
+          "Les clotures de ce soir gradent les planchers : au-dessus de 46 391 $, le plancher Bitcoin tient, en dessous la cassure est reelle - le fil de Cardano est 0,12430 $, le plancher d'Ether 1 414 $"
+        ]
+      }
+    },
+    {
       "id": "LPeHWq5iDP8",
       "type": "longform",
       "title": "Bitcoin Closed Above $50K — Now the Pullback Test",
