@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1560,6 +1560,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "xI96e53veqA",
+      "type": "short",
+      "title": "Bitcoin Fell 7%: $50K Was Just a Visit",
+      "date": "2026-12-11",
+      "duration": "0:56",
+      "durationISO": "PT56S",
+      "url": "https://youtube.com/shorts/xI96e53veqA",
+      "thumbnail": "https://i.ytimg.com/vi/xI96e53veqA/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 10, Coinbase), Bitcoin closed down 7.0 percent at $46,884, giving back the $50,000 wall it took only a day earlier. Ether closed down 4.1 percent and Cardano down 4.9 percent, with ADA closing a hair under its $0.1243 floor. About $584 million in leveraged bets were liquidated, mostly longs, and even a cooler November inflation print (CPI down 0.1 percent on the month) did not stop the slide. Tonight, two floors decide: Bitcoin above $46,390 and Cardano above $0.1243."
+        ],
+        "fr": [
+          "Hier a la cloture (10 dec., Coinbase), Bitcoin a ferme a 46 884 $, -7,0 % - il a rendu le mur des 50 000 $ pris la veille seulement. Ether a ferme a -4,1 % et Cardano a -4,9 %, ADA fermant un cheveu sous son plancher de 0,1243 $. Environ 584 millions de dollars de positions a effet de levier ont ete liquidees, surtout des longs, et meme un chiffre d inflation de novembre plus doux (IPC -0,1 % sur le mois) n a pas arrete la glissade. Ce soir, deux planchers decident : Bitcoin au-dessus de 46 390 $ et Cardano au-dessus de 0,1243 $."
         ]
       }
     },
