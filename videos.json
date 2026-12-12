@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1585,6 +1585,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "g1pNJ0jAmnk",
+      "type": "short",
+      "title": "Bitcoin's Floor Was Pierced — Then It Held",
+      "date": "2026-12-12",
+      "duration": "0:56",
+      "durationISO": "PT56S",
+      "url": "https://youtube.com/shorts/g1pNJ0jAmnk",
+      "thumbnail": "https://i.ytimg.com/vi/g1pNJ0jAmnk/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 11, Coinbase), all three Power 5 floors were pierced in the session and all three held on the close. Bitcoin dipped to $45,617, below its $46,390 floor, then closed at $46,935, up 0.11 percent. Ether closed up 0.07 percent and Cardano up 0.64 percent, both back above their floors. That long lower wick means sellers pushed through and buyers bought the close back. Fear and Greed ticked up from 5 to 7. Held is not healed: tomorrow weekly close still grades this base."
+        ],
+        "fr": [
+          "Hier a la cloture (11 dec., Coinbase), les trois planchers Power 5 ont ete perces en seance et les trois ont tenu en cloture. Bitcoin est descendu a 45 617 $, sous son plancher de 46 390 $, puis a ferme a 46 935 $, +0,11 %. Ether a ferme a +0,07 % et Cardano a +0,64 %, tous deux revenus au-dessus de leurs planchers. Cette longue meche basse veut dire que les vendeurs ont pousse a travers et que les acheteurs ont rachete la cloture. La peur est remontee de 5 a 7. Tenu n est pas gueri : la cloture hebdo de demain grade encore cette base."
         ]
       }
     },
