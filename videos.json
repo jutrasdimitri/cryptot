@@ -1589,6 +1589,24 @@
       }
     },
     {
+      "id": "pyn31TsaFhI",
+      "type": "short",
+      "title": "BREAKING: Hylo Exploit Drains $5.19M in 12 Seconds on Solana",
+      "date": "2026-12-11",
+      "duration": "0:50",
+      "durationISO": "PT50S",
+      "url": "https://youtube.com/shorts/pyn31TsaFhI",
+      "thumbnail": "https://i.ytimg.com/vi/pyn31TsaFhI/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Breaking Dec 11, 2026: Hylo exploit on Solana - 11 flash loans in about 12 seconds exploited a 13% price gap; about 9.86M hyUSD burned from the Earn Pool; attacker kept about $5.19M; protocol paused; hyUSD fell to about 84 cents; Loopscale froze its Hylo vaults."
+        ],
+        "fr": [
+          "Breaking 11 dec. 2026 : exploit Hylo sur Solana - 11 flash loans en environ 12 secondes ont exploite un ecart de prix de 13 %; environ 9,86M de hyUSD brules du Earn Pool; l attaquant a garde environ 5,19 millions $; protocole en pause; hyUSD tombe a environ 84 cents; Loopscale a gele ses coffres Hylo."
+        ]
+      }
+    },
+    {
       "id": "YQZeP--t1-4",
       "type": "short",
       "title": "What Does Oversold Mean? RSI, Explained Simply",
