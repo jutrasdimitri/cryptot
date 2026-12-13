@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1585,6 +1585,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "E8nb8x28fMU",
+      "type": "short",
+      "title": "Cardano Broke Its Floor While Bitcoin Repaired",
+      "date": "2026-12-13",
+      "duration": "0:55",
+      "durationISO": "PT55S",
+      "url": "https://youtube.com/shorts/E8nb8x28fMU",
+      "thumbnail": "https://i.ytimg.com/vi/E8nb8x28fMU/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 12, Coinbase), the Power Five split in two. Bitcoin closed at $47,606, up 1.4 percent. Ether closed at $1,458, up 0.6 percent. Cardano closed down 1.3 percent, below its $0.12430 floor, the line it defended on Friday. Losing a floor on a close is a breakdown: the floor gave way. This morning Bitcoin and Ether are back above their shortest daily average; Cardano is not. Tonight's weekly close grades everyone."
+        ],
+        "fr": [
+          "Hier a la cloture (12 dec., Coinbase), les Power Five se sont divises en deux. Bitcoin a ferme a 47 606 $, +1,4 %. Ether a ferme a 1 458 $, +0,6 %. Cardano a ferme a -1,3 %, sous son plancher de 0,12430 $, la ligne defendue vendredi. Perdre un plancher en cloture, c est une cassure : le plancher a cede. Ce matin, Bitcoin et Ether sont revenus au-dessus de leur plus courte moyenne daily; Cardano non. La cloture hebdo de ce soir grade tout le monde."
         ]
       }
     },
