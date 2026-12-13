@@ -28,6 +28,31 @@
       }
     },
     {
+      "id": "o4GHhNbg5JM",
+      "type": "longform",
+      "title": "The Man Who Vanished: Satoshi Nakamoto | Power 5 Founders #5",
+      "date": "2026-12-13",
+      "duration": "15:35",
+      "durationISO": "PT15M35S",
+      "url": "https://www.youtube.com/watch?v=o4GHhNbg5JM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/o4GHhNbg5JM",
+      "thumbnail": "https://i.ytimg.com/vi/o4GHhNbg5JM/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Satoshi Nakamoto biography - who is Satoshi Nakamoto: the Bitcoin founder, told in plain language, with the receipts on screen",
+          "The cypherpunks and the precursors, the nine-page whitepaper of October 31, 2008, the genesis block, and the first transaction to Hal Finney",
+          "The disappearance of April 2011, the untouched million, and the identity hypotheses - labeled as hypotheses, never as facts",
+          "Power 5 Founders episode 5 - the finale: the series is complete (Hoskinson, Buterin, Yakovenko, Ripple, and the ghost who started it all)"
+        ],
+        "fr": [
+          "Biographie de Satoshi Nakamoto : qui est Satoshi Nakamoto, le fondateur de Bitcoin, raconte en langage clair, avec les preuves a l'ecran",
+          "Les cypherpunks et les precurseurs, le livre blanc de neuf pages du 31 octobre 2008, le bloc genesis et la premiere transaction a Hal Finney",
+          "La disparition d'avril 2011, le million jamais touche et les hypotheses d'identite - presentees comme des hypotheses, jamais comme des faits",
+          "Power 5 Founders episode 5 - la finale : la serie est complete (Hoskinson, Buterin, Yakovenko, Ripple, et le fantome qui a tout commence)"
+        ]
+      }
+    },
+    {
       "id": "lQA39U1R37o",
       "type": "longform",
       "title": "Cardano Broke, Bitcoin Repaired: Tonight's Weekly Close",
@@ -49,6 +74,31 @@
           "Cet apres-midi, Cardano repasse au-dessus du plancher en seance, et la cloture hebdo de ce soir decide : une cloture hebdo Bitcoin au-dessus de 46 391 $ met fin a neuf semaines rouges de suite, et une cloture Cardano au-dessus de 0,12430 $ transforme la cassure en busted breakdown",
           "Les baleines ont redistribue ~40 000 BTC cette semaine pendant que les petits porteurs ajoutaient ~17 400 BTC",
           "Langage clair, les niveaux d abord : bloc TA Power 5 complet, coin par coin"
+        ]
+      }
+    },
+    {
+      "id": "8rT3IuVvNDI",
+      "type": "longform",
+      "title": "Bitcoin Pushes Toward $48K: Sunday's Weekly Close Decides",
+      "date": "2026-12-12",
+      "duration": "9:34",
+      "durationISO": "PT9M34S",
+      "url": "https://www.youtube.com/watch?v=8rT3IuVvNDI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/8rT3IuVvNDI",
+      "thumbnail": "https://i.ytimg.com/vi/8rT3IuVvNDI/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 11, Coinbase), all three Power 5 floors were swept in the session - and all three held on the close: Bitcoin $46,935 (+0.11%) after a $45,617 low, Ether $1,449 (+0.07%), Cardano $0.12505 (+0.64%)",
+          "Today Bitcoin pushed to $48,291 and Ether retook its first daily average",
+          "Spot Bitcoin ETFs lost $197.2M on Dec 11 yet finished the week +$571.3M - the first positive week since October",
+          "Tomorrow's weekly close above $46,391 would end nine straight red weeks - plain language, levels first"
+        ],
+        "fr": [
+          "Hier a la cloture (11 dec., Coinbase), les trois planchers Power 5 ont ete balayes en seance - et les trois ont tenu en cloture : Bitcoin 46 935 $ (+0,11 %) apres un creux a 45 617 $, Ether 1 449 $ (+0,07 %), Cardano 0,12505 $ (+0,64 %)",
+          "Aujourd'hui, Bitcoin a pousse a 48 291 $ et Ether a repris sa premiere moyenne quotidienne",
+          "Les ETF Bitcoin spot ont perdu 197,2 M$ le 11 dec. mais ont fini la semaine a +571,3 M$ - premiere semaine positive depuis octobre",
+          "La cloture hebdo de demain au-dessus de 46 391 $ mettrait fin a neuf semaines rouges de suite - langage clair, les niveaux d'abord"
         ]
       }
     },
