@@ -28,6 +28,31 @@
       }
     },
     {
+      "id": "lQA39U1R37o",
+      "type": "longform",
+      "title": "Cardano Broke, Bitcoin Repaired: Tonight's Weekly Close",
+      "date": "2026-12-13",
+      "duration": "10:16",
+      "durationISO": "PT10M16S",
+      "url": "https://www.youtube.com/watch?v=lQA39U1R37o",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/lQA39U1R37o",
+      "thumbnail": "https://i.ytimg.com/vi/lQA39U1R37o/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 12, Coinbase), Cardano closed at $0.12341 (-1.31%) - below its $0.12430 floor, the first close under it since Dec 6 - while Bitcoin closed at $47,606 (+1.43%) and Ether at $1,458 (+0.60%)",
+          "This afternoon Cardano trades back above the floor in the session, and tonight's weekly close decides: a Bitcoin weekly close above $46,391 ends nine straight red weeks, and a Cardano close above $0.12430 turns the break into a busted breakdown",
+          "Whales redistributed ~40,000 BTC this week while small holders added ~17,400 BTC",
+          "Plain language, levels first: full Power 5 TA block, coin by coin"
+        ],
+        "fr": [
+          "Hier a la cloture (12 dec., Coinbase), Cardano a ferme a 0,12341 $ (-1,31 %) - sous son plancher de 0,12430 $, premiere cloture dessous depuis le 6 dec. - pendant que Bitcoin fermait a 47 606 $ (+1,43 %) et Ether a 1 458 $ (+0,60 %)",
+          "Cet apres-midi, Cardano repasse au-dessus du plancher en seance, et la cloture hebdo de ce soir decide : une cloture hebdo Bitcoin au-dessus de 46 391 $ met fin a neuf semaines rouges de suite, et une cloture Cardano au-dessus de 0,12430 $ transforme la cassure en busted breakdown",
+          "Les baleines ont redistribue ~40 000 BTC cette semaine pendant que les petits porteurs ajoutaient ~17 400 BTC",
+          "Langage clair, les niveaux d abord : bloc TA Power 5 complet, coin par coin"
+        ]
+      }
+    },
+    {
       "id": "aufV3ETx1ys",
       "type": "longform",
       "title": "Bitcoin Missed the Rebound: Tonight's Floor Decides",
