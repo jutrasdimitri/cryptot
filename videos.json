@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1660,6 +1660,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "ArfHI8XFKlI",
+      "type": "short",
+      "title": "Ether's First Close Above Its Line, Cardano Still Below",
+      "date": "2026-12-14",
+      "duration": "0:59",
+      "durationISO": "PT59S",
+      "url": "https://youtube.com/shorts/ArfHI8XFKlI",
+      "thumbnail": "https://i.ytimg.com/vi/ArfHI8XFKlI/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 13, Coinbase), Ether closed at $1,469, up 0.8 percent, above its shortest daily average for the first time in this rebound. Bitcoin closed at $47,568, down 0.1 percent. Cardano closed up 0.2 percent, but still below its $0.12430 floor. On the week, Bitcoin and Ether finished green for the first time in this rebound, while Cardano fell 4.1 percent. This morning, Bitcoin's 4-hour momentum crossed down: the short-term repair is out of breath, even while the daily repair still holds."
+        ],
+        "fr": [
+          "Hier a la cloture (13 dec., Coinbase), Ether a ferme a 1 469 $, +0,8 %, au-dessus de sa plus courte moyenne daily pour la premiere fois dans ce rebond. Bitcoin a ferme a 47 568 $, -0,1 %. Cardano a ferme a +0,2 %, mais toujours sous son plancher de 0,12430 $. Sur la semaine, Bitcoin et Ether ont fini verts pour la premiere fois dans ce rebond, Cardano a chute de 4,1 %. Ce matin, le momentum 4H de Bitcoin a croise a la baisse : la reparation court terme est a bout de souffle, meme si la reparation daily tient."
         ]
       }
     },
