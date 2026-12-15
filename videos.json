@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1685,6 +1685,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "cNmPEYpJ-eo",
+      "type": "short",
+      "title": "BREAKING: Bitcoin Falls 7% Toward $44K, Ether Drops 7.6%",
+      "date": "2026-12-15",
+      "duration": "0:38",
+      "durationISO": "PT38S",
+      "url": "https://youtube.com/shorts/cNmPEYpJ-eo",
+      "thumbnail": "https://i.ytimg.com/vi/cNmPEYpJ-eo/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Breaking Dec 15, 2026: Bitcoin fell 7% in 24 hours toward $44,000; Ether fell 7.6%; Bitcoin broke below its $47,000 range; over $660M in leveraged bets wiped out in one day."
+        ],
+        "fr": [
+          "Breaking 15 dec. 2026 : Bitcoin a chute de 7 % en 24 heures vers 44 000 $; Ether -7,6 %; Bitcoin a casse sous sa zone des 47 000 $; plus de 660 M$ de paris a effet de levier effaces en un jour."
         ]
       }
     },
