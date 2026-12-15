@@ -53,6 +53,31 @@
       }
     },
     {
+      "id": "dR8SeZUNMbo",
+      "type": "longform",
+      "title": "Three Floors Broke: Bitcoin's Bounce Meets a Hot PPI",
+      "date": "2026-12-15",
+      "duration": "11:15",
+      "durationISO": "PT11M15S",
+      "url": "https://www.youtube.com/watch?v=dR8SeZUNMbo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/dR8SeZUNMbo",
+      "thumbnail": "https://i.ytimg.com/vi/dR8SeZUNMbo/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Three floors broke on the same close (Dec 14): BTC closed at $45,702.56 below its $46,390.51 floor, ETH at $1,383.44 below $1,413.68, ADA at $0.11767 below $0.12215",
+          "The night took Bitcoin near $43,700 and liquidations hit $728.76M, about 89% of them longs; the afternoon bounce now meets a hot core PPI",
+          "Core PPI came in hot at +0.4% vs +0.2% expected, and spot Bitcoin ETFs saw a third straight outflow day (-$293.1M on Dec 14)",
+          "Cardano's 520M treasury cap vote: early tally about 24-to-1 No and CardanoYoda voted No; Fear and Greed at 5 (Extreme Fear, day 33)"
+        ],
+        "fr": [
+          "Trois planchers ont casse sur la meme cloture (14 dec.) : BTC a ferme a 45 702,56 $ sous son plancher de 46 390,51 $, ETH a 1 383,44 $ sous 1 413,68 $, ADA a 0,11767 $ sous 0,12215 $",
+          "La nuit a amene Bitcoin pres de 43 700 $ et les liquidations ont atteint 728,76 M$, environ 89 % de positions longues; le rebond de l'apres-midi rencontre maintenant un PPI core chaud",
+          "Le PPI core est sorti chaud a +0,4 % contre +0,2 % attendu, et les ETF Bitcoin spot ont connu un 3e jour de sorties (-293,1 M$ le 14 dec.)",
+          "Vote du plafond de tresorerie Cardano de 520 M : decompte precoce d'environ 24 contre 1 Non et CardanoYoda a vote Non; Fear and Greed a 5 (peur extreme, 33e jour)"
+        ]
+      }
+    },
+    {
       "id": "SFwWcT4_pBA",
       "type": "longform",
       "title": "Power 5 Weekly TA: Green Weeks, Then a Red Monday",
