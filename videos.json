@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1710,6 +1710,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "LvO6RIHq-pM",
+      "type": "short",
+      "title": "Cardano Rose Alone: Bitcoin Lost Its Last Thread",
+      "date": "2026-12-16",
+      "duration": "0:52",
+      "durationISO": "PT52S",
+      "url": "https://youtube.com/shorts/LvO6RIHq-pM",
+      "thumbnail": "https://i.ytimg.com/vi/LvO6RIHq-pM/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 15, Coinbase), Cardano closed up 1.6 percent, while Bitcoin fell 3.2 percent and Ether slipped 0.3 percent. In plain language, that is relative strength: rising while the leader falls. Bitcoin also lost its last daily thread, as its daily momentum crossed down. Cardano tested 12.3 cents in the day, but closed below 12.2 cents, so nothing is repaired yet. Tonight, a Cardano close above 12.2 cents would bust the breakdown."
+        ],
+        "fr": [
+          "Hier a la cloture (15 dec., Coinbase), Cardano a ferme en hausse de 1,6 %, pendant que Bitcoin perdait 3,2 % et Ether 0,3 %. En langage clair, c'est de la force relative : monter pendant que le leader baisse. Bitcoin a aussi perdu son dernier fil quotidien, son momentum daily ayant croise a la baisse. Cardano a teste 12,3 cents en journee, mais a ferme sous 12,2 cents : rien n'est repare. Ce soir, une cloture de Cardano au-dessus de 12,2 cents casserait la cassure baissiere (busted breakdown)."
         ]
       }
     },
