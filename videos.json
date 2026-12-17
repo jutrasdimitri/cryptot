@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1735,6 +1735,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "T7i57TTWBs8",
+      "type": "short",
+      "title": "The Wicks Were Rejected: Cardano Leads the Bounce",
+      "date": "2026-12-17",
+      "duration": "0:58",
+      "durationISO": "PT58S",
+      "url": "https://youtube.com/shorts/T7i57TTWBs8",
+      "thumbnail": "https://i.ytimg.com/vi/T7i57TTWBs8/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday (Dec 16), Bitcoin wicked down to $42,450, below its $42,884 floor, and Ether fell to $1,303, below its $1,326 floor. But a wick is not a close: in plain language, price only visited those levels and got rejected. Both closed back above their floors. This morning the bounce is synchronized: Cardano up 4.9 percent, Bitcoin up 2.2 percent, Ether up 3.6 percent. None of it counts until tonight's close."
+        ],
+        "fr": [
+          "Hier (16 dec.), Bitcoin a fait une meche jusqu'a 42 450 $, sous son plancher de 42 884 $, et Ether est tombe a 1 303 $, sous son plancher de 1 326 $. Mais une meche n'est pas une cloture : en langage clair, le prix a seulement visite ces niveaux avant d'etre rejete. Les deux ont ferme au-dessus de leurs planchers. Ce matin, le rebond est synchronise : Cardano +4,9 %, Bitcoin +2,2 %, Ether +3,6 %. Rien ne compte avant la cloture de ce soir."
         ]
       }
     },
