@@ -1739,6 +1739,24 @@
       }
     },
     {
+      "id": "-qXzZQV4b8Q",
+      "type": "short",
+      "title": "What Is an Order Book? Explained Simply",
+      "date": "2026-12-17",
+      "duration": "0:50",
+      "durationISO": "PT50S",
+      "url": "https://youtube.com/shorts/-qXzZQV4b8Q",
+      "thumbnail": "https://i.ytimg.com/vi/-qXzZQV4b8Q/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "What is an order book, in plain language? Every exchange keeps a live list of orders that have not filled yet: the bids on one side, the asks on the other. The gap between the best bid and the best ask is the spread: the small toll you pay for trading right now instead of waiting. A deep book absorbs big trades calmly; a thin one lets a single large order shove the price around."
+        ],
+        "fr": [
+          "C'est quoi, un order book, en langage clair ? Chaque bourse garde une liste en direct des ordres pas encore executes : les bids d'un cote, les asks de l'autre. L'ecart entre le meilleur bid et le meilleur ask, c'est le spread : le petit peage que tu paies pour trader tout de suite au lieu d'attendre. Un carnet profond absorbe calmement les gros trades ; un carnet mince laisse un seul gros ordre bousculer le prix."
+        ]
+      }
+    },
+    {
       "id": "39qd_S2JM1Q",
       "type": "short",
       "title": "BREAKING: Ethereum ETH Reclaims $1,500 — Up 13%",
