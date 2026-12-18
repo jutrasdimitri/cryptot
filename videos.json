@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1760,6 +1760,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "hOHNx86C9KY",
+      "type": "short",
+      "title": "Cardano and Ether Confirmed. Bitcoin Didn't.",
+      "date": "2026-12-18",
+      "duration": "0:57",
+      "durationISO": "PT57S",
+      "url": "https://youtube.com/shorts/hOHNx86C9KY",
+      "thumbnail": "https://i.ytimg.com/vi/hOHNx86C9KY/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 17), Cardano closed up 5.4 percent above both lines it had lost, confirming the busted breakdown: in plain language, a floor broke and then got taken back. Ether closed up 5.7 percent, back above its lost floor. Bitcoin poked above its line during the day, then closed up 1.8 percent, still below it. A poke is not a confirmation. Only the close counts. This morning all three are breathing, down less than 1 percent, and the two reclaimed floors are still holding."
+        ],
+        "fr": [
+          "Hier a la cloture (17 dec.), Cardano a ferme en hausse de 5,4 %, au-dessus des deux lignes perdues, confirmant la fausse cassure : en langage clair, un plancher casse puis repris. Ether a ferme en hausse de 5,7 %, de retour au-dessus de son plancher perdu. Bitcoin a perce sa ligne en journee, puis a ferme en hausse de 1,8 %, toujours en dessous. Une percee n'est pas une confirmation. Seule la cloture compte. Ce matin, les trois respirent, en baisse de moins de 1 %, et les deux planchers repris tiennent toujours."
         ]
       }
     },
