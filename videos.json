@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1785,6 +1785,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "BwNBXgd_Sfk",
+      "type": "short",
+      "title": "Bitcoin Pokes Above Its Line — All Three Push Together",
+      "date": "2026-12-19",
+      "duration": "0:59",
+      "durationISO": "PT59S",
+      "url": "https://youtube.com/shorts/BwNBXgd_Sfk",
+      "thumbnail": "https://i.ytimg.com/vi/BwNBXgd_Sfk/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 18), Cardano and Ether held their reclaimed floors for a second day: Cardano closed up 3.29 percent and Ether up 5.52 percent. Bitcoin closed up 2.07 percent, still below its line. This morning all three are pushing together: Cardano up 3.45 percent above the old ceiling, Ether up 3.28 percent above its wall, and Bitcoin up 2.73 percent, poking above its line in price. A poke is not a close: only tonight's closes count."
+        ],
+        "fr": [
+          "Hier a la cloture (18 dec.), Cardano et Ether ont tenu leurs planchers repris pour une deuxieme journee : Cardano a ferme en hausse de 3,29 % et Ether de 5,52 %. Bitcoin a ferme en hausse de 2,07 %, toujours sous sa ligne. Ce matin, les trois poussent ensemble : Cardano en hausse de 3,45 % au-dessus de l'ancien plafond, Ether de 3,28 % au-dessus de son mur, et Bitcoin de 2,73 %, percant sa ligne en prix. Une percee n'est pas une cloture : seules les clotures de ce soir comptent."
         ]
       }
     },
