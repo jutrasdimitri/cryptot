@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1810,6 +1810,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "FZ9Ujp4Kt0g",
+      "type": "short",
+      "title": "All Three Broke Out. Now Comes the Retest.",
+      "date": "2026-12-20",
+      "duration": "0:56",
+      "durationISO": "PT56S",
+      "url": "https://youtube.com/shorts/FZ9Ujp4Kt0g",
+      "thumbnail": "https://i.ytimg.com/vi/FZ9Ujp4Kt0g/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 19), all three broke out together: Cardano closed up 1.82 percent above its old ceiling, Ether up 3.18 percent above its wall, and Bitcoin up 2.95 percent above its line. This morning comes the retest: Cardano down 1.26 percent in price, Bitcoin down 1.19 percent sitting right on its line, Ether down 0.86 percent still above its wall. A retest is a throwback: price knocking on the line it just broke. Tonight's closes decide whether those lines become floors."
+        ],
+        "fr": [
+          "Hier a la cloture (19 dec.), les trois ont casse ensemble : Cardano a ferme en hausse de 1,82 % au-dessus de son ancien plafond, Ether de 3,18 % au-dessus de son mur, et Bitcoin de 2,95 % au-dessus de sa ligne. Ce matin, c'est le retest : Cardano en baisse de 1,26 % en prix, Bitcoin de 1,19 % assis sur sa ligne, Ether de 0,86 % toujours au-dessus de son mur. Un retest est un throwback : le prix qui revient cogner sur la ligne qu'il vient de casser. Les clotures de ce soir decident si ces lignes deviennent des planchers."
         ]
       }
     },
