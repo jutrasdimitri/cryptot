@@ -653,7 +653,7 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
         </div>
         <div><label class="block text-gray-400 text-xs mb-1 uppercase">Payment Method</label><select id="paymentSelect" name="PaymentMethod" class="w-full bg-black border border-gray-700 text-white p-3 focus:border-brand-green"><option value="CARD">Card / Apple Pay / Google Pay</option><option value="INTERAC">Interac e-Transfer</option><option value="BTC">Bitcoin (BTC)</option><option value="ETH">Ethereum (ETH)</option><option value="ADA">Cardano (ADA)</option><option value="XRP">XRP</option><option value="SOL">Solana (SOL)</option></select></div>
         <div><label class="block text-gray-400 text-xs mb-1 uppercase">Email</label><input type="email" name="Email" required class="w-full bg-black border border-gray-700 text-white p-3 focus:border-brand-green"></div>
-        <div><label class="block text-gray-400 text-xs mb-1 uppercase">Address</label><textarea name="Address" required rows="3" class="w-full bg-black border border-gray-700 text-white p-3 focus:border-brand-green"></textarea></div>
+        <div id="addressBlock"><label class="block text-gray-400 text-xs mb-1 uppercase">Address</label><textarea name="Address" required rows="3" class="w-full bg-black border border-gray-700 text-white p-3 focus:border-brand-green"></textarea></div>
         <button id="submitBtn" type="submit" class="w-full py-4 bg-brand-green text-black font-bold text-lg hover:bg-white transition-all uppercase font-orbitron tracking-wider mt-4">PAY NOW</button>
       </form>
     </div>
@@ -754,12 +754,28 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
     }
     function closeModal(reset = false) { document.getElementById("orderModal").classList.add("hidden"); if (reset) { orderForm.reset(); const currInput = document.getElementById("currencyInput"); if (currInput) currInput.value = "USD"; } }
    
+    function toggleAddressForCard() {
+      var block = document.getElementById("addressBlock");
+      if (!block || !paySelect) return;
+      var isCard = paySelect.value === "CARD";
+      block.classList.toggle("hidden", isCard);
+      block.querySelectorAll("input, textarea").forEach(function (inp) {
+        if (isCard) {
+          inp.dataset.wasRequired = inp.required ? "1" : "";
+          inp.required = false;
+        } else {
+          inp.required = inp.dataset.wasRequired === "1";
+        }
+      });
+    }
+
     function updatePaymentUI(){
       payLogosRow.innerHTML = "";
       const mode = paySelect.value;
-      if (mode === "CARD") { ["visa","mc","amex","applepay","gpay"].forEach(k => payLogosRow.appendChild(getIconNode(k))); submitBtn.textContent = "PAY NOW"; return; }
-      if (mode === "INTERAC") { payLogosRow.appendChild(getIconNode("interac")); submitBtn.textContent = "SUBMIT ORDER"; return; }
+      if (mode === "CARD") { ["visa","mc","amex","applepay","gpay"].forEach(k => payLogosRow.appendChild(getIconNode(k))); submitBtn.textContent = "PAY NOW"; toggleAddressForCard(); return; }
+      if (mode === "INTERAC") { payLogosRow.appendChild(getIconNode("interac")); submitBtn.textContent = "SUBMIT ORDER"; toggleAddressForCard(); return; }
       const map = { BTC:"btc", ETH:"eth", ADA:"ada", XRP:"xrp", SOL:"sol" }; payLogosRow.appendChild(getIconNode(map[mode] || "btc")); submitBtn.textContent = "SUBMIT ORDER";
+      toggleAddressForCard();
     }
     paySelect.addEventListener("change", updatePaymentUI);
     const qtySelectEl = orderForm ? orderForm.querySelector('select[name="Quantity"]') : null;
@@ -770,7 +786,8 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
       const fd = new FormData(orderForm); if (fd.has("website")) fd.set("website", "");
       const ts = Number(fd.get("ts")); if (!Number.isFinite(ts) || (Date.now() - ts) < 800) { errorBox.textContent = "Security check failed."; errorBox.classList.remove("hidden"); return; }
       const email = (fd.get("Email") || "").toString().trim(); const address = (fd.get("Address") || "").toString().trim();
-      if (!email || !address) { errorBox.textContent = "Missing fields."; errorBox.classList.remove("hidden"); return; }
+      const addrBlock = document.getElementById("addressBlock"); const addrVisible = !addrBlock || !addrBlock.classList.contains("hidden");
+      if (!email || (addrVisible && !address)) { errorBox.textContent = "Missing fields."; errorBox.classList.remove("hidden"); return; }
 
       const productKey = (fd.get("ProductKey") || "").toString().trim(); const payMode = (fd.get("PaymentMethod") || "").toString().trim();
       submitBtn.disabled = true; submitBtn.classList.add("opacity-60", "cursor-not-allowed"); submitBtn.textContent = "PROCESSING...";

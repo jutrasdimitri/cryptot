@@ -291,6 +291,20 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
       </div>
     </div>
 
+    <div class="max-w-xl mx-auto px-4 mt-6 mb-2">
+      <div class="flex items-center justify-between gap-4 border border-brand-green/40 bg-black/80 px-4 py-3">
+        <div class="text-left">
+          <div class="text-white font-orbitron font-bold text-base leading-tight">ETH // CODE IS LAW</div>
+          <div class="price-display text-brand-green font-bold text-xl" data-base="35">$35 USD</div>
+          <div class="text-gray-400 text-xs">Livraison internationale gratuite // Free international shipping</div>
+        </div>
+        <button onclick="openModal('ETH','ETH // CODE IS LAW')" class="shrink-0 px-5 py-3 bg-brand-green text-black font-black text-sm hover:bg-white transition-all uppercase font-orbitron tracking-widest">Commande S&eacute;curis&eacute;e</button>
+      </div>
+      <p class="text-center mt-3">
+        <a href="fr-eth-noel.html" class="text-brand-green underline text-sm">🎄 Voir la collection Noël de ce coin // See this coin's Christmas collection</a>
+      </p>
+    </div>
+
     <article class="wiki-content bg-brand-panel border border-[#627EEA]/20 p-6 md:p-12 relative overflow-hidden mb-24">
       
         <h2 style="margin-top:0;">Ce qu'est Ethereum — En une phrase</h2>
@@ -858,7 +872,7 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
 
         <div><label class="block text-gray-400 text-xs mb-1 uppercase">Courriel</label><input type="email" name="Email" required class="w-full bg-black border border-gray-700 text-white p-3 focus:border-brand-green"></div>
 
-        <div class="space-y-3">
+        <div class="space-y-3" id="addressBlock">
           <label class="block text-gray-400 text-xs mb-1 uppercase">Adresse de Livraison</label>
           <input type="text" name="Address_Street" required placeholder="Numéro et Rue" autocomplete="street-address" class="w-full bg-black border border-gray-700 text-white p-3 text-sm focus:border-brand-green focus:outline-none placeholder-gray-600 rounded-none">
           <div class="grid grid-cols-2 gap-4">
@@ -1008,6 +1022,21 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
       if (reset && orderForm) orderForm.reset();
     }
 
+    function toggleAddressForCard() {
+      var block = document.getElementById("addressBlock");
+      if (!block || !paySelect) return;
+      var isCard = paySelect.value === "CARD";
+      block.classList.toggle("hidden", isCard);
+      block.querySelectorAll("input").forEach(function (inp) {
+        if (isCard) {
+          inp.dataset.wasRequired = inp.required ? "1" : "";
+          inp.required = false;
+        } else {
+          inp.required = inp.dataset.wasRequired === "1";
+        }
+      });
+    }
+
     function updatePaymentUI(){
       if(!payLogosRow || !paySelect) return;
       payLogosRow.innerHTML = "";
@@ -1015,18 +1044,19 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
       if (mode === "CARD") {
         ["visa","mc","amex","applepay","gpay"].forEach(k => { const n = getIconNode(k); if(n) payLogosRow.appendChild(n); });
         if(submitBtn) submitBtn.textContent = "PAYER / PAY NOW"; 
-        return;
+        toggleAddressForCard(); return;
       }
       if (mode === "INTERAC") {
         const n = getIconNode("interac");
         if(n) payLogosRow.appendChild(n);
         if(submitBtn) submitBtn.textContent = "SOUMETTRE / SUBMIT";
-        return;
+        toggleAddressForCard(); return;
       }
       const map = { BTC:"btc", ETH:"eth", ADA:"ada", XRP:"xrp", SOL:"sol" };
       const coinIcon = getIconNode(map[mode] || "btc");
       if(coinIcon) payLogosRow.appendChild(coinIcon);
       if(submitBtn) submitBtn.textContent = "SOUMETTRE / SUBMIT";
+      toggleAddressForCard();
     }
 
     if(paySelect) paySelect.addEventListener("change", updatePaymentUI);
@@ -1045,8 +1075,10 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
         // Validation des nouveaux champs
         const street = (fd.get("Address_Street") || "").toString().trim();
         const city = (fd.get("Address_City") || "").toString().trim();
+        const addrBlock = document.getElementById("addressBlock");
+        const addrVisible = !addrBlock || !addrBlock.classList.contains("hidden");
 
-        if (!email || !street || !city) {
+        if (!email || (addrVisible && (!street || !city))) {
           if(errorBox) { errorBox.textContent = "Missing fields (Email, Street, City) / Champs manquants."; errorBox.classList.remove("hidden"); }
           return;
         }
@@ -1060,20 +1092,24 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
           submitBtn.textContent = "PROCESSING...";
         }
 
+        // 1. FORMSPREE (notification) — tentée dans tous les cas ; son échec ne bloque plus un paiement par carte.
+        let formspreeOk = false;
         try {
-          // 1. FORMSPREE
           const payload = Object.fromEntries(fd.entries());
           payload._subject = "New Order: " + productKey + " (" + payMode + ")";
           const res = await fetch(FORM_ENDPOINT, {
             method: "POST", headers: { "Accept": "application/json", "Content-Type": "application/json" },
             body: JSON.stringify(payload),
           });
-          if (!res.ok) throw new Error("Server Error.");
+          formspreeOk = res.ok;
+        } catch (err) {
+          formspreeOk = false;
+        }
 
           // 2. REDIRECTION STRIPE (SI CARTE)
           if (payMode === "CARD") {
             const link = PAYMENT_LINKS[productKey];
-            if (!link) throw new Error("Link not found.");
+            if (!link) { if(errorBox) { errorBox.textContent = "Error occurred. Try again."; errorBox.classList.remove("hidden"); } if(submitBtn) { submitBtn.disabled = false; submitBtn.classList.remove("opacity-60", "cursor-not-allowed"); submitBtn.textContent = "RETRY"; } return; }
             const url = new URL(link);
             url.searchParams.set("prefilled_email", email);
             url.searchParams.set("client_reference_id", "CryptoT-" + Date.now());
@@ -1081,13 +1117,14 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
             return;
           }
 
-          // 3. SUCCES (INTERAC/CRYPTO)
-          orderForm.classList.add("hidden");
-          if(statusBox) statusBox.classList.remove("hidden");
-        } catch (err) {
+          // 3. SUCCES (INTERAC/CRYPTO) — pour ces modes, la notification EST la commande : succès seulement si elle est passée.
+          if (formspreeOk) {
+            orderForm.classList.add("hidden");
+            if(statusBox) statusBox.classList.remove("hidden");
+          } else {
           if(errorBox) { errorBox.textContent = "Error occurred. Try again."; errorBox.classList.remove("hidden"); }
           if(submitBtn) { submitBtn.disabled = false; submitBtn.classList.remove("opacity-60", "cursor-not-allowed"); submitBtn.textContent = "RETRY"; }
-        }
+          }
       });
     }
   </script>

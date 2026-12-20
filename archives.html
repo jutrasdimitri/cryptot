@@ -578,7 +578,7 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
         </div>
         <div><label class="block text-gray-400 text-[10px] mb-1 uppercase">Payment Method</label><select id="paymentSelect" name="PaymentMethod" class="w-full bg-black border border-gray-700 text-white p-3 text-sm focus:border-brand-green outline-none"><option value="CARD">Card / Apple Pay / Google Pay</option><option value="INTERAC">Interac e-Transfer</option><option value="BTC">Bitcoin (BTC)</option><option value="ETH">Ethereum (ETH)</option><option value="ADA">Cardano (ADA)</option><option value="XRP">XRP</option><option value="SOL">Solana (SOL)</option></select></div>
         <div><label class="block text-gray-400 text-[10px] mb-1 uppercase">Email Address</label><input type="email" name="Email" required placeholder="satoshi@nakamoto.com" class="w-full bg-black border border-gray-700 text-white p-3 text-sm focus:border-brand-green outline-none"></div>
-        <div class="space-y-3">
+        <div class="space-y-3" id="addressBlock">
           <label class="block text-gray-400 text-xs mb-1 uppercase">Shipping Address</label>
           <input type="text" name="Address_Street" required placeholder="Number and Street" class="w-full bg-black border border-gray-700 text-white p-3 text-sm focus:border-brand-green outline-none">
           <div class="grid grid-cols-2 gap-4">
@@ -716,6 +716,21 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
       if (reset && orderForm) orderForm.reset();
     }
 
+    function toggleAddressForCard() {
+      var block = document.getElementById("addressBlock");
+      if (!block || !paySelect) return;
+      var isCard = paySelect.value === "CARD";
+      block.classList.toggle("hidden", isCard);
+      block.querySelectorAll("input").forEach(function (inp) {
+        if (isCard) {
+          inp.dataset.wasRequired = inp.required ? "1" : "";
+          inp.required = false;
+        } else {
+          inp.required = inp.dataset.wasRequired === "1";
+        }
+      });
+    }
+
     function updatePaymentUI(){
       payLogosRow.innerHTML = "";
       const mode = paySelect.value;
@@ -730,6 +745,7 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
         const coinIcon = getIconNode(map[mode]); if(coinIcon) payLogosRow.appendChild(coinIcon);
         submitBtn.textContent = "SUBMIT";
       }
+      toggleAddressForCard();
     }
 
     paySelect.addEventListener("change", updatePaymentUI);
@@ -745,34 +761,27 @@ src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
       const productKey = payload.ProductKey;
       const payMode = payload.PaymentMethod;
 
+      // FORMSPREE (notification) — tentée, mais son échec ne bloque plus un paiement par carte.
+      let formspreeOk = false;
       try {
         const res = await fetch(FORM_ENDPOINT, {
           method: "POST",
           headers: { "Accept": "application/json", "Content-Type": "application/json" },
           body: JSON.stringify(payload),
         });
-        
-        if (!res.ok) throw new Error();
-
-        let redirected = false;
-        const goNext = () => {
-          if (redirected) return;
-          redirected = true;
-          
-          if (payMode === "CARD" && PAYMENT_LINKS[productKey]) {
-            const link = PAYMENT_LINKS[productKey];
-            window.location.href = link + "?prefilled_email=" + encodeURIComponent(email);
-          } else {
-            // Mode Interac ou Crypto : on reste sur la page
-            orderForm.classList.add("hidden");
-            statusBox.classList.remove("hidden");
-          }
-        };
-
-        // Google Ads tag removed (Sept 2026) — proceed directly.
-        goNext();
+        formspreeOk = res.ok;
       } catch (err) {
         console.error(err);
+        formspreeOk = false;
+      }
+
+      if (payMode === "CARD" && PAYMENT_LINKS[productKey]) {
+        window.location.href = PAYMENT_LINKS[productKey] + "?prefilled_email=" + encodeURIComponent(email);
+      } else if (formspreeOk) {
+        // Mode Interac ou Crypto : on reste sur la page
+        orderForm.classList.add("hidden");
+        statusBox.classList.remove("hidden");
+      } else {
         errorBox.textContent = "Error occurred. Please try again.";
         errorBox.classList.remove("hidden");
         submitBtn.disabled = false;

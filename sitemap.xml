@@ -101,7 +101,23 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://cryptot.shop/accessories.html</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://cryptot.shop/funny.html</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://cryptot.shop/fr-about.html</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://cryptot.shop/fr-accessories.html</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://cryptot.shop/fr-funny.html</loc>
     <priority>0.80</priority>
   </url>
   <url>

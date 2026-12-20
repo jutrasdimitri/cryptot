@@ -1,98 +1,77 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-RQF4846HHK"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-RQF4846HHK');
-  gtag('config', 'AW-17754769101');
-</script>
-
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CryptoT — Coin du jour</title>
+<meta name="description" content="Le coin du jour CryptoT — l'info avant tout. Wear your assets." />
+<meta name="robots" content="noindex, nofollow" />
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CryptoT — Coin du jour</title>
-  <meta name="description" content="Le coin du jour CryptoT — l'info avant tout. Wear your assets." />
-  <meta name="robots" content="noindex, nofollow" />
-  <style>
-    body { background-color:#050505; color:#e5e5e5; font-family:ui-monospace,Menlo,monospace;
-           display:flex; min-height:100vh; align-items:center; justify-content:center;
-           text-align:center; margin:0; padding:24px; }
-    .brand { font-size:13px; letter-spacing:.3em; color:#39ff14; margin-bottom:16px; }
-    .brand span { color:#fff; }
-    a { color:#39ff14; }
-    .links a { margin:0 6px; }
-  </style>
-<!-- Meta Pixel Code -->
+<!--
+  VERSION COMPLÈTE (audit tunnel 2026-12-20) — GO de Dim reçu le 2026-12-20, déployée le 2026-12-20.
+  Inclut tout le correctif technique de go-technique.html (UTM + redirection
+  rapide en <head>), PLUS un changement de COMPORTEMENT :
+  ROUTAGE SAISONNIER NOËL — du 13 nov. au 26 déc. (chaque année), le lien en
+  bio atterrit sur la page NOËL du coin du jour (même info + produit brodé),
+  avec utm_campaign=noel-<année>.
+  Avant (version live) : la fenêtre Noël s'arrêtait le 20 nov. 2026 — donc
+  pendant tout le magasinage des Fêtes de décembre, le lien en bio envoyait
+  vers la page info régulière, sans aucun renvoi à la collection Noël.
+  Hors fenêtre : page info du coin du jour, utm_campaign=coin-du-jour.
+  Changer la destination du lien en bio = décision de Dim.
+-->
 <script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '959540400562975');
-fbq('track', 'PageView');
+  // Lien en bio → coin du jour. Même rotation que les posts IG
+  // (ancre : dim 20 sept 2026 = ADA).
+  (function () {
+    var ORDER = ["ADA", "ETH", "SOL", "XRP", "BTC"];
+    try {
+      var anchor = new Date(2026, 8, 20);
+      anchor.setHours(0, 0, 0, 0);
+      var today = new Date();
+      today.setHours(0, 0, 0, 0);
+      var diff = Math.round((today - anchor) / 86400000);
+      var coin = ORDER[((diff % 5) + 5) % 5].toLowerCase();
+      var lang = (navigator.language || navigator.userLanguage || "en").toLowerCase();
+      var prefix = (lang.indexOf("fr") === 0 ? "fr-" : "");
+      var year = today.getFullYear();
+      // Fenêtre des Fêtes : 13 nov. → 26 déc. inclusivement, chaque année.
+      var seasonStart = new Date(year, 10, 13);
+      var seasonEnd = new Date(year, 11, 26);
+      var utmBase = "utm_source=instagram&utm_medium=bio";
+      if (today >= seasonStart && today <= seasonEnd) {
+        window.location.replace("/" + prefix + coin + "-noel.html?" + utmBase + "&utm_campaign=noel-" + year);
+        return;
+      }
+      window.location.replace("/" + prefix + coin + ".html?" + utmBase + "&utm_campaign=coin-du-jour");
+    } catch (e) {
+      /* Échec rare : le corps de page ci-dessous offre les liens manuels. */
+    }
+  })();
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=959540400562975&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+<style>
+  body { background-color:#050505; color:#e5e5e5; font-family:ui-monospace,Menlo,monospace;
+         display:flex; min-height:100vh; align-items:center; justify-content:center;
+         text-align:center; margin:0; padding:24px; }
+  .brand { font-size:13px; letter-spacing:.3em; color:#39ff14; margin-bottom:16px; }
+  .brand span { color:#fff; }
+  a { color:#39ff14; }
+  .links a { margin:0 6px; }
+</style>
 </head>
 <body>
   <div>
     <p class="brand">CRYPTO<span>T</span> — COIN DU JOUR // COIN OF THE DAY</p>
-    <p id="msg">Redirection vers la page info du jour… // Redirecting to today's info page…</p>
-    <noscript>
-      <p>Choisis ton coin // Pick your coin :</p>
-      <p class="links">
-        <a href="/ada.html">ADA</a>·<a href="/eth.html">ETH</a>·<a href="/sol.html">SOL</a>·<a href="/xrp.html">XRP</a>·<a href="/btc.html">BTC</a>
-      </p>
-      <p>🎄 Collection Noël // Christmas Collection :</p>
-      <p class="links">
-        <a href="/ada-noel.html">ADA</a>·<a href="/eth-noel.html">ETH</a>·<a href="/sol-noel.html">SOL</a>·<a href="/xrp-noel.html">XRP</a>·<a href="/btc-noel.html">BTC</a>
-      </p>
-    </noscript>
+    <p>Redirection vers la page info du jour… // Redirecting to today's info page…</p>
+    <p>Choisis ton coin // Pick your coin :</p>
+    <p class="links">
+      <a href="/ada.html?utm_source=instagram&utm_medium=bio&utm_campaign=coin-du-jour">ADA</a>·<a href="/eth.html?utm_source=instagram&utm_medium=bio&utm_campaign=coin-du-jour">ETH</a>·<a href="/sol.html?utm_source=instagram&utm_medium=bio&utm_campaign=coin-du-jour">SOL</a>·<a href="/xrp.html?utm_source=instagram&utm_medium=bio&utm_campaign=coin-du-jour">XRP</a>·<a href="/btc.html?utm_source=instagram&utm_medium=bio&utm_campaign=coin-du-jour">BTC</a>
+    </p>
+    <p>🎄 Collection Noël // Christmas Collection :</p>
+    <p class="links">
+      <a href="/ada-noel.html?utm_source=instagram&utm_medium=bio&utm_campaign=noel">ADA</a>·<a href="/eth-noel.html?utm_source=instagram&utm_medium=bio&utm_campaign=noel">ETH</a>·<a href="/sol-noel.html?utm_source=instagram&utm_medium=bio&utm_campaign=noel">SOL</a>·<a href="/xrp-noel.html?utm_source=instagram&utm_medium=bio&utm_campaign=noel">XRP</a>·<a href="/btc-noel.html?utm_source=instagram&utm_medium=bio&utm_campaign=noel">BTC</a>
+    </p>
   </div>
-
-  <script>
-    // Lien en bio → page INFO du coin du jour (éduquer avant de vendre).
-    // Même rotation que les posts IG (ancre : dim 20 sept 2026 = ADA).
-    (function () {
-      var ORDER = ["ADA", "ETH", "SOL", "XRP", "BTC"];
-      try {
-        var anchor = new Date(2026, 8, 20);
-        anchor.setHours(0, 0, 0, 0);
-        var today = new Date();
-        today.setHours(0, 0, 0, 0);
-        var diff = Math.round((today - anchor) / 86400000);
-        var coin = ORDER[((diff % 5) + 5) % 5].toLowerCase();
-        var lang = (navigator.language || navigator.userLanguage || "en").toLowerCase();
-        var prefix = (lang.indexOf("fr") === 0 ? "fr-" : "");
-        // SEMAINE DE LANCEMENT NOËL (13 au 20 nov. 2026) : la collection Noël passe
-        // en tête — le lien en bio atterrit sur la page Noël du coin du jour (qui
-        // contient la même info + le produit brodé). UTM instagram pour séparer le
-        // trafic humain du trafic robot. Après le 20 nov., retour automatique à la
-        // page info du coin du jour.
-        var launchStart = new Date(2026, 10, 13);
-        var launchEnd = new Date(2026, 10, 20);
-        if (today >= launchStart && today <= launchEnd) {
-          window.location.replace("/" + prefix + coin + "-noel.html?utm_source=instagram&utm_medium=bio&utm_campaign=noel-2026");
-          return;
-        }
-        var page = prefix + coin + ".html";
-        window.location.replace("/" + page);
-      } catch (e) {
-        document.getElementById("msg").textContent = "Choisis ton coin ci-dessous. // Pick your coin below.";
-      }
-    })();
-  </script>
 </body>
 </html>
