@@ -3,6 +3,31 @@
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
+      "id": "dVcWDVvyp6k",
+      "type": "longform",
+      "title": "On That Day: The SEC Sued Ripple | The Full XRP Lawsuit Story",
+      "date": "2026-12-22",
+      "duration": "12:31",
+      "durationISO": "PT12M31S",
+      "url": "https://www.youtube.com/watch?v=dVcWDVvyp6k",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/dVcWDVvyp6k",
+      "thumbnail": "https://i.ytimg.com/vi/dVcWDVvyp6k/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "On December 22, 2020, the SEC sued Ripple Labs, Brad Garlinghouse and Chris Larsen over a $1.3 billion unregistered securities offering of XRP - episode two of On That Day, the series that revisits the dates that made crypto history",
+          "The cascade: Coinbase suspends XRP (announced Dec 28, 2020), Bitstamp, OKCoin, Crypto.com and Kraken follow - XRP falls from about $0.55 to about $0.17 and misses the entire 2021 bull run while the XRP Army organizes for court",
+          "The fight: Ripple fair notice defense and the Hinman documents (unsealed June 13, 2023); July 13, 2023, Judge Analisa Torres rules XRP itself is not an investment contract - exchange sales lawful, institutional sales not - and exchanges relist within hours",
+          "The endgame: charges against Garlinghouse and Larsen dropped (Oct 2023), the $125,035,150 final judgment (Aug 7, 2024), and both appeals dismissed on August 7, 2025 - the case is over; XRP stands just under $0.80 in December 2026"
+        ],
+        "fr": [
+          "Le 22 decembre 2020, la SEC a poursuivi Ripple Labs, Brad Garlinghouse et Chris Larsen pour une offre de titres non enregistree de 1,3 milliard $ en XRP - episode deux de On That Day, la serie qui revisite les dates qui ont fait l histoire crypto",
+          "La cascade : Coinbase suspend XRP (annonce le 28 decembre 2020), Bitstamp, OKCoin, Crypto.com et Kraken suivent - XRP tombe d environ 0,55 $ a environ 0,17 $ et manque tout le bull run de 2021 pendant que la XRP Army s organise pour le tribunal",
+          "Le combat : la defense de fair notice de Ripple et les documents Hinman (descelles le 13 juin 2023); le 13 juillet 2023, la juge Analisa Torres statue que XRP lui-meme n est pas un contrat d investissement - ventes sur les bourses legales, ventes institutionnelles non - et les bourses relistent en quelques heures",
+          "La fin : accusations contre Garlinghouse et Larsen abandonnees (oct. 2023), jugement final de 125 035 150 $ (7 aout 2024) et appels retires le 7 aout 2025 - l affaire est terminee; XRP est juste sous 0,80 $ en decembre 2026"
+        ]
+      }
+    },
+    {
       "id": "cV65BuvCTSg",
       "type": "longform",
       "title": "The Four Men Who Built XRP | Power 5 Founders #4",
