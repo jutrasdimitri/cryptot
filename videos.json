@@ -78,6 +78,30 @@
       }
     },
     {
+      "id": "D3JPfbZxktk",
+      "type": "longform",
+      "title": "Bitcoin Held $44,424 by $44: Cardano's Floor Broke in Price",
+      "date": "2026-12-22",
+      "duration": "8:42",
+      "durationISO": "PT8M42S",
+      "url": "https://www.youtube.com/watch?v=D3JPfbZxktk",
+      "thumbnail": "https://i.ytimg.com/vi/D3JPfbZxktk/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close, all three retests failed: Cardano closed -4.92% at $0.12593, Bitcoin -3.03% at $44,995.99, and Ether -3.54% at $1,485.79",
+          "This afternoon the floors underneath got their test: Bitcoin's low was $44,468, just $44 above its $44,424 floor, while Cardano traded near $0.1228, below its $0.12430 floor in price",
+          "Bitcoin funds lost $216.6M on Monday while Ether funds took in $26.6M for a third straight green day, and tomorrow's PCE report is the next scheduled test",
+          "The full Power 5 levels - ADA, ETH, SOL, XRP, BTC - in plain language"
+        ],
+        "fr": [
+          "Hier a la cloture, les trois retests ont echoue : Cardano -4,92 % a 0,12593 $, Bitcoin -3,03 % a 44 995,99 $, Ether -3,54 % a 1 485,79 $",
+          "Cet apres-midi, les planchers ont ete testes : creux de Bitcoin a 44 468 $, soit 44 $ au-dessus de son plancher de 44 424 $, pendant que Cardano tradait pres de 0,1228 $, sous son plancher de 0,12430 $ en prix",
+          "Les fonds Bitcoin ont perdu 216,6 M$ lundi pendant que les fonds Ether ont recu 26,6 M$ pour un troisieme jour vert de suite, et le rapport PCE de demain est le prochain test",
+          "Les niveaux Power 5 au complet - ADA, ETH, SOL, XRP, BTC - en langage clair"
+        ]
+      }
+    },
+    {
       "id": "wAyx_uozBSY",
       "type": "longform",
       "title": "Power 5 Weekly TA: The Retest Is Failing in Price",
