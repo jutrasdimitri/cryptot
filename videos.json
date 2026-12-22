@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1860,6 +1860,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "jDOBuadX-6w",
+      "type": "short",
+      "title": "All Three Retests Failed: Tonight's Floors Decide",
+      "date": "2026-12-22",
+      "duration": "0:58",
+      "durationISO": "PT58S",
+      "url": "https://youtube.com/shorts/jDOBuadX-6w",
+      "thumbnail": "https://i.ytimg.com/vi/jDOBuadX-6w/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 21), all three retests failed: Cardano closed down 4.92 percent back toward the middle of its rectangle, Bitcoin closed down 3.03 percent below its line, and Ether closed down 3.54 percent back inside its range. Tonight's closes grade the floors underneath."
+        ],
+        "fr": [
+          "Hier a la cloture (21 dec.), les trois retests ont echoue : Cardano a ferme en baisse de 4,92 % vers le milieu de son rectangle, Bitcoin en baisse de 3,03 % sous sa ligne, et Ether en baisse de 3,54 % de retour dans son range. Les clotures de ce soir gradent les planchers."
         ]
       }
     },
