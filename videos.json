@@ -78,6 +78,30 @@
       }
     },
     {
+      "id": "SqNTlASfCRY",
+      "type": "longform",
+      "title": "The Retest Day: Bitcoin Holds Its Line, Ether Lost Its Wall",
+      "date": "2026-12-23",
+      "duration": "9:04",
+      "durationISO": "PT9M4S",
+      "url": "https://www.youtube.com/watch?v=SqNTlASfCRY",
+      "thumbnail": "https://i.ytimg.com/vi/SqNTlASfCRY/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close, all three took them back: Cardano closed +3.43% at $0.13025, Bitcoin +6.62% at $47,976, and Ether +3.99% at $1,544.99",
+          "This afternoon the retest is grading them live: Bitcoin trades near $46,944, still above its $46,390.51 line in price, Cardano near $0.1263, still above its $0.12430 floor, and Ether near $1,512, back below its $1,535.37 wall",
+          "Core PCE came in at 3.4%, a three-year high, Bitcoin funds lost $77.3M and Ether funds $32.5M on Tuesday, and the Fear and Greed index sits at 10",
+          "The full Power 5 levels - ADA, ETH, SOL, XRP, BTC - in plain language"
+        ],
+        "fr": [
+          "Hier a la cloture, les trois ont repris leurs lignes : Cardano +3,43 % a 0,13025 $, Bitcoin +6,62 % a 47 976 $, Ether +3,99 % a 1 544,99 $",
+          "Cet apres-midi, le retest les grade en direct : Bitcoin pres de 46 944 $, toujours au-dessus de sa ligne de 46 390,51 $ en prix, Cardano pres de 0,1263 $, au-dessus de son plancher de 0,12430 $, et Ether pres de 1 512 $, repasse sous son mur de 1 535,37 $",
+          "Le PCE de base est sorti a 3,4 %, un sommet de 3 ans, les fonds Bitcoin ont perdu 77,3 M$ et les fonds Ether 32,5 M$ mardi, et l'indice Fear and Greed est a 10",
+          "Les niveaux Power 5 au complet - ADA, ETH, SOL, XRP, BTC - en langage clair"
+        ]
+      }
+    },
+    {
       "id": "D3JPfbZxktk",
       "type": "longform",
       "title": "Bitcoin Held $44,424 by $44: Cardano's Floor Broke in Price",
