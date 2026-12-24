@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1933,6 +1933,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "K_sMws75HBM",
+      "type": "short",
+      "title": "BREAKING: Russia's Biggest Bank Opens Bitcoin Trading",
+      "date": "2026-12-24",
+      "duration": "0:45",
+      "durationISO": "PT45S",
+      "url": "https://youtube.com/shorts/K_sMws75HBM",
+      "thumbnail": "https://i.ytimg.com/vi/K_sMws75HBM/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Breaking Dec 24, 2026: Sberbank, Russia's largest bank, opened Bitcoin (BTC) and Ether (ETH) trading to all customers inside SberBank Online (Android and web), per RBC; over 40,000 wallet applications since Dec 1; USDT and external transfers planned early 2027."
+        ],
+        "fr": [
+          "Breaking 24 dec. 2026 : Sberbank, la plus grande banque de Russie, a ouvert le trading de Bitcoin (BTC) et d Ether (ETH) a tous ses clients dans SberBank Online (Android et web), selon RBC; plus de 40 000 demandes de portefeuilles depuis le 1er dec.; USDT et transferts externes prevus debut 2027."
         ]
       }
     },
