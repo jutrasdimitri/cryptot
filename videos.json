@@ -1962,6 +1962,24 @@
       }
     },
     {
+      "id": "xgbIprJrSds",
+      "type": "short",
+      "title": "BREAKING: Coinbase Confirms Christmas Day Exploit",
+      "date": "2026-12-25",
+      "duration": "0:44",
+      "durationISO": "PT44S",
+      "url": "https://youtube.com/shorts/xgbIprJrSds",
+      "thumbnail": "https://i.ytimg.com/vi/xgbIprJrSds/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Breaking Dec 25, 2026: Coinbase confirmed attackers exploited a deposit processing bug to steal corporate cash; customer funds unaffected, bug patched; analyst MLM flagged about $80 million in withdrawals, mostly USDC, not confirmed by Coinbase."
+        ],
+        "fr": [
+          "Breaking 25 dec. 2026 : Coinbase a confirme que des attaquants ont exploite un bug de traitement des depots pour voler des fonds corporatifs; fonds clients non touches, bug corrige; l analyste MLM a signale environ 80 millions de dollars de retraits, surtout en USDC, non confirmes par Coinbase."
+        ]
+      }
+    },
+    {
       "id": "Q9pK7aTnyFo",
       "type": "short",
       "title": "Bitcoin Touched $50K on Christmas — But Settled Below It",
