@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1958,6 +1958,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "Q9pK7aTnyFo",
+      "type": "short",
+      "title": "Bitcoin Touched $50K on Christmas — But Settled Below It",
+      "date": "2026-12-25",
+      "duration": "1:04",
+      "durationISO": "PT64S",
+      "url": "https://youtube.com/shorts/Q9pK7aTnyFo",
+      "thumbnail": "https://i.ytimg.com/vi/Q9pK7aTnyFo/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 23), two held and one slipped: Cardano closed at $0.127 above its floor, Bitcoin at $47,003 above its line, Ether at $1,524 below its wall. This morning all three rebound together into a Fed wall: core inflation at 3.4 percent, 85 percent odds of a January hike, stocks closing at 1 p.m. for Christmas Eve."
+        ],
+        "fr": [
+          "Hier a la cloture (23 dec.), deux ont tenu et un a glisse : Cardano a $0,127 au-dessus de son plancher, Bitcoin a $47 003 au-dessus de sa ligne, Ether a $1 524 sous son mur. Ce matin, rebond synchronise face au mur de la Fed : inflation de base a 3,4 %, 85 % de chances d'une hausse en janvier, bourse fermee a 13 h pour la veille de Noel."
         ]
       }
     },
