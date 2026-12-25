@@ -78,6 +78,31 @@
       }
     },
     {
+      "id": "0YG6wiB-zBk",
+      "type": "longform",
+      "title": "Coinbase Exploit on Christmas: Bitcoin's $50K Touch, Explained",
+      "date": "2026-12-25",
+      "duration": "8:48",
+      "durationISO": "PT8M48S",
+      "url": "https://www.youtube.com/watch?v=0YG6wiB-zBk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/0YG6wiB-zBk",
+      "thumbnail": "https://i.ytimg.com/vi/0YG6wiB-zBk/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close: Cardano closed at $0.13105 above its $0.12430 floor but below its $0.133 ceiling, Bitcoin closed at $49,181.35 above its $46,390.51 line, and Ether closed at $1,560.11 above its $1,535.37 wall",
+          "On Christmas Day, Coinbase confirmed a deposit-processing bug was exploited to take corporate cash - no customer funds touched, bug patched - while on-chain trackers flagged about $80M to $86M in withdrawals Coinbase has not confirmed",
+          "Bitcoin touched above $50,000 for the first time since December 10, but about $11B in Deribit options settled at $49,697.15, below the round number, and US spot Bitcoin ETFs took in $281.7M on Christmas Eve",
+          "Fear & Greed sits at 15 (Extreme Fear) - the full Power 5 levels, in plain language"
+        ],
+        "fr": [
+          "Hier a la cloture : Cardano a 0,13105 $ au-dessus de son plancher de 0,12430 $ mais sous son plafond de 0,133 $, Bitcoin a 49 181,35 $ au-dessus de sa ligne de 46 390,51 $, et Ether a 1 560,11 $ au-dessus de son mur de 1 535,37 $",
+          "Le jour de Noel, Coinbase a confirme qu'un bug de traitement des depots a ete exploite pour prendre des fonds corporatifs - aucun fonds client touche, bug corrige - pendant que les trackers on-chain signalaient environ 80 a 86 M$ de retraits non confirmes par Coinbase",
+          "Bitcoin a touche au-dessus de 50 000 $ pour la premiere fois depuis le 10 decembre, mais environ 11 G$ d'options Deribit se sont regles a 49 697,15 $, sous le chiffre rond, et les ETF Bitcoin spot americains ont recu 281,7 M$ la veille de Noel",
+          "Fear & Greed a 15 (peur extreme) - tous les niveaux du Power 5, en langage clair"
+        ]
+      }
+    },
+    {
       "id": "114z4lsIw78",
       "type": "longform",
       "title": "Bitcoin Nears $50K on Christmas Eve: XRP Leads the Rally",
