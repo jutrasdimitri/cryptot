@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -1983,6 +1983,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "liNVo5tIp5Q",
+      "type": "short",
+      "title": "After Christmas, Crypto Pulls Back: Do the Floors Hold?",
+      "date": "2026-12-26",
+      "duration": "1:03",
+      "durationISO": "PT63S",
+      "url": "https://youtube.com/shorts/liNVo5tIp5Q",
+      "thumbnail": "https://i.ytimg.com/vi/liNVo5tIp5Q/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 25), Christmas delivered a split verdict: Bitcoin closed at $49,873 above its $49,338 base, Ether at $1,588 above its wall for a second straight day, Cardano at $0.13066 below its $0.133 ceiling for a second straight day. This morning all three pull back together: Cardano -2.93 percent, Bitcoin -2.09 percent, Ether -1.79 percent - the first real test of the new floors."
+        ],
+        "fr": [
+          "Hier a la cloture (25 dec.), verdict partage de Noel : Bitcoin a 49 873 $ au-dessus de sa base de 49 338 $, Ether a 1 588 $ au-dessus de son mur pour une deuxieme journee de suite, Cardano a 0,13066 $ sous son plafond de 0,133 $ pour une deuxieme journee de suite. Ce matin, repli synchronise : Cardano -2,93 %, Bitcoin -2,09 %, Ether -1,79 % - le premier vrai test des nouveaux planchers."
         ]
       }
     },
