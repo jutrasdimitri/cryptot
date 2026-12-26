@@ -78,6 +78,31 @@
       }
     },
     {
+      "id": "sKryLeJpZ68",
+      "type": "longform",
+      "title": "After Christmas Pullback: Bitcoin, Ether and Cardano Floors Tested",
+      "date": "2026-12-26",
+      "duration": "9:10",
+      "durationISO": "PT9M10S",
+      "url": "https://www.youtube.com/watch?v=sKryLeJpZ68",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/sKryLeJpZ68",
+      "thumbnail": "https://i.ytimg.com/vi/sKryLeJpZ68/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close: Bitcoin closed at $49,873.28 above its new $49,338 base, Ether closed at $1,588.06 above its $1,535.37 wall for a second straight day, and Cardano closed at $0.13066 below its $0.133 ceiling but above its $0.12430 floor",
+          "This morning all three pulled back together - Cardano about -2.93%, Bitcoin about -2.09%, Ether about -1.79% - and by the afternoon prices had lifted off the morning lows: Bitcoin near $49,586, Ether near $1,582, Cardano near $0.128",
+          "No floor in our registry broke; Fear & Greed sits at 15 (Extreme Fear)",
+          "Tonight's closes, and Sunday's weekly close, decide whether the Christmas bases become floors - the full Power 5 levels, in plain language"
+        ],
+        "fr": [
+          "Hier a la cloture : Bitcoin a 49 873,28 $ au-dessus de sa nouvelle base de 49 338 $, Ether a 1 588,06 $ au-dessus de son mur de 1 535,37 $ pour un 2e jour de suite, et Cardano a 0,13066 $ sous son plafond de 0,133 $ mais au-dessus de son plancher de 0,12430 $",
+          "Ce matin, les trois ont recule ensemble - Cardano environ -2,93 %, Bitcoin environ -2,09 %, Ether environ -1,79 % - et en apres-midi les prix avaient quitte les creux du matin : Bitcoin pres de 49 586 $, Ether pres de 1 582 $, Cardano pres de 0,128 $",
+          "Aucun plancher de notre registre n'a casse; Fear & Greed a 15 (peur extreme)",
+          "Les clotures de ce soir, et la cloture hebdomadaire de dimanche, decident si les bases de Noel deviennent des planchers - tous les niveaux du Power 5, en langage clair"
+        ]
+      }
+    },
+    {
       "id": "0YG6wiB-zBk",
       "type": "longform",
       "title": "Coinbase Exploit on Christmas: Bitcoin's $50K Touch, Explained",
