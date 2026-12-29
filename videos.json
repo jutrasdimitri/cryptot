@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -2058,6 +2058,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "tJ-9TNaPcDo",
+      "type": "short",
+      "title": "Ether's Throwback Held: One Floor Passed Its Test",
+      "date": "2026-12-29",
+      "duration": "1:04",
+      "durationISO": "PT64S",
+      "url": "https://youtube.com/shorts/tJ-9TNaPcDo",
+      "thumbnail": "https://i.ytimg.com/vi/tJ-9TNaPcDo/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 27), the Sunday weekly verdict split three ways: Ether closed its week at $1,577.67 above its $1,535.37 wall, Cardano closed at $0.12371 just below its $0.12430 floor after five straight days of defending it, Bitcoin closed at $49,249.08, $89 below its $49,338 line. This morning all three slide again and Ether is retesting its brand new floor."
+        ],
+        "fr": [
+          "Hier a la cloture (27 dec.), le verdict hebdomadaire du dimanche s est divise en trois : Ether a cloture sa semaine a 1 577,67 $ au-dessus de son mur de 1 535,37 $, Cardano a 0,12371 $ juste sous son plancher de 0,12430 $ apres cinq jours de defense, Bitcoin a 49 249,08 $, 89 $ sous sa ligne de 49 338 $. Ce matin, les trois glissent a nouveau et Ether reteste son tout nouveau plancher."
         ]
       }
     },
