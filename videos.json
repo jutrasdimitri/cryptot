@@ -2062,6 +2062,24 @@
       }
     },
     {
+      "id": "XdgpMU3egWw",
+      "type": "short",
+      "title": "What Is a Blockchain? Explained Simply",
+      "date": "2026-12-29",
+      "duration": "0:48",
+      "durationISO": "PT48S",
+      "url": "https://youtube.com/shorts/XdgpMU3egWw",
+      "thumbnail": "https://i.ytimg.com/vi/XdgpMU3egWw/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "What is a blockchain, in plain language? It is a shared record book that many computers keep copies of at the same time. New transactions are checked together and added as a block linked to the block before it - that link is the chain, and why old pages are hard to rewrite. No single office owns the book, and everyone can verify the same history. Education only, not financial advice."
+        ],
+        "fr": [
+          "C est quoi une blockchain, en langage clair? C est un livre de registres partage que beaucoup d ordinateurs gardent en copies en meme temps. Les nouvelles transactions sont verifiees ensemble et ajoutees comme un bloc lie au bloc precedent - ce lien est la chaine, et pourquoi les anciennes pages sont difficiles a reecrire. Aucun bureau unique ne possede le livre, et tout le monde peut verifier la meme histoire. Education seulement, pas un conseil financier."
+        ]
+      }
+    },
+    {
       "id": "tJ-9TNaPcDo",
       "type": "short",
       "title": "Ether's Throwback Held: One Floor Passed Its Test",
