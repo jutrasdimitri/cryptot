@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -2083,6 +2083,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "INBfkLkL9NI",
+      "type": "short",
+      "title": "56 Cents From Losing the Wall: Ether's Close Call",
+      "date": "2026-12-30",
+      "duration": "1:07",
+      "durationISO": "PT67S",
+      "url": "https://youtube.com/shorts/INBfkLkL9NI",
+      "thumbnail": "https://i.ytimg.com/vi/INBfkLkL9NI/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 29), Ether closed at $1,535.93, just $0.56 above its $1,535.37 wall, after dipping to $1,522.14 - the floor bent but did not break. Cardano closed at $0.12264 below its $0.12430 floor for a third day, above its range bottom near $0.12168. Bitcoin closed at $48,029.25 below its $49,338 base. This morning all three bounce together and the Fed minutes land at 2 p.m. ET."
+        ],
+        "fr": [
+          "Hier a la cloture (29 dec.), Ether a cloture a 1 535,93 $, a peine 0,56 $ au-dessus de son mur de 1 535,37 $, apres un creux a 1 522,14 $ - le plancher a plie sans casser. Cardano a cloture a 0,12264 $ sous son plancher de 0,12430 $ pour un troisieme jour, au-dessus du bas de son range pres de 0,12168 $. Bitcoin a cloture a 48 029,25 $ sous sa base de 49 338 $. Ce matin, les trois rebondissent ensemble et les minutes de la Fed arrivent a 14 h HE."
         ]
       }
     },
