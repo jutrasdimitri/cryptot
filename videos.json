@@ -2087,6 +2087,24 @@
       }
     },
     {
+      "id": "vnXk_OOToP8",
+      "type": "short",
+      "title": "What Is a Stablecoin? Explained Simply",
+      "date": "2026-12-30",
+      "duration": "0:57",
+      "durationISO": "PT57S",
+      "url": "https://youtube.com/shorts/vnXk_OOToP8",
+      "thumbnail": "https://i.ytimg.com/vi/vnXk_OOToP8/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "What is a stablecoin, in plain language? It is a crypto token built to stay at one steady price, usually one United States dollar, backed by reserves meant to match it one for one. People use stablecoins to move dollars on crypto rails and park value between trades. The catch: a stablecoin is only as solid as the reserves and the promise behind it. Education only, not financial advice."
+        ],
+        "fr": [
+          "C est quoi un stablecoin, en langage clair? C est un jeton crypto concu pour rester a un prix stable, habituellement un dollar americain, adosse a des reserves censees le couvrir un pour un. On s en sert pour deplacer des dollars sur les rails crypto et parquer de la valeur entre deux echanges. Le piege : un stablecoin vaut ce que valent ses reserves et la promesse derriere. Education seulement, pas un conseil financier."
+        ]
+      }
+    },
+    {
       "id": "2Hx-n9qPnEs",
       "type": "short",
       "title": "BREAKING: Bittensor Halts Chain After $36M TAO Exploit",
