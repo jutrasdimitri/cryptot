@@ -78,6 +78,31 @@
       }
     },
     {
+      "id": "rOqN_o5g-ZA",
+      "type": "longform",
+      "title": "Bittensor's $36M Halt: Fed Minutes Land, Levels Tonight",
+      "date": "2026-12-30",
+      "duration": "10:42",
+      "durationISO": "PT10M42S",
+      "url": "https://www.youtube.com/watch?v=rOqN_o5g-ZA",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/rOqN_o5g-ZA",
+      "thumbnail": "https://i.ytimg.com/vi/rOqN_o5g-ZA/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Bittensor stopped its whole blockchain at 06:22 UTC after about 230,000 TAO - roughly $36 million - left large accounts; about 91,000 TAO was recovered, the restart was pushed to 17:30 UTC, and co-founder Jacob Steeves pointed to a flaw in RISC Zero and pledged repayment in TAO",
+          "Bitcoin ETFs lost $12.7 million on December 29, ending the $449.3 million inflow streak; the Fed minutes from the December 8-9 hike to 4.00%-4.25% landed at 2 p.m. ET",
+          "Power 5 TA coin by coin: Cardano under $0.12430, Ether above its $1,535.37 wall, Bitcoin under $49,338, plus the Solana and XRP levels",
+          "Tonight's closes grade the levels; Fear & Greed 10 (Extreme Fear), plain language, levels first"
+        ],
+        "fr": [
+          "Bittensor a arrete toute sa chaine a 06:22 UTC apres la sortie d'environ 230 000 TAO - roughly 36 millions $ - de gros comptes; environ 91 000 TAO recuperes, redemarrage repousse a 17:30 UTC, et le cofondateur Jacob Steeves a pointe une faille de RISC Zero et promis un remboursement en TAO",
+          "Les ETF Bitcoin ont perdu 12,7 millions $ le 29 dec., mettant fin a la serie d'entrees de 449,3 millions $; les minutes de la Fed de la hausse des 8-9 dec. a 4,00 %-4,25 % sont sorties a 14 h HE",
+          "Analyse technique Power 5 coin par coin : Cardano sous 0,12430 $, Ether au-dessus de son mur de 1 535,37 $, Bitcoin sous 49 338 $, plus les niveaux de Solana et XRP",
+          "Les clotures de ce soir noteront les niveaux; Fear & Greed 10 (peur extreme), en langage simple, les niveaux d'abord"
+        ]
+      }
+    },
+    {
       "id": "4VYWvYJijxM",
       "type": "longform",
       "title": "Bitcoin ETFs Took In $449M: Price Still Won't Follow",
