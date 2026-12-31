@@ -2112,6 +2112,24 @@
       }
     },
     {
+      "id": "QVfxozwQzOg",
+      "type": "short",
+      "title": "What Is a Private Key? Explained Simply",
+      "date": "2026-12-31",
+      "duration": "0:47",
+      "durationISO": "PT47S",
+      "url": "https://youtube.com/shorts/QVfxozwQzOg",
+      "thumbnail": "https://i.ytimg.com/vi/QVfxozwQzOg/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "What is a private key, in plain language? It is the secret code that proves the crypto in a wallet is yours, and lets you approve sending it. Your wallet address is like a mailbox anyone can see; the private key is the only key that opens it. Whoever holds it controls the coins - never share it, never type it into a random website, and never store it in a photo or a cloud note. Education only, not financial advice."
+        ],
+        "fr": [
+          "C est quoi une cle privee, en langage clair? C est le code secret qui prouve que la crypto d un portefeuille est a vous et qui permet d approuver un envoi. L adresse du portefeuille est comme une boite aux lettres que tout le monde peut voir; la cle privee est la seule cle qui l ouvre. Celui qui la detient controle les coins - ne jamais la partager, ni la taper sur un site au hasard, ni la garder dans une photo ou une note cloud. Education seulement, pas un conseil financier."
+        ]
+      }
+    },
+    {
       "id": "246n74n30X4",
       "type": "short",
       "title": "All Three Levels Reclaimed: Crypto's Close Verdict",
