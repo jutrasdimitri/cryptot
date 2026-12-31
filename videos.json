@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -2108,6 +2108,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "246n74n30X4",
+      "type": "short",
+      "title": "All Three Levels Reclaimed: Crypto's Close Verdict",
+      "date": "2026-12-31",
+      "duration": "1:10",
+      "durationISO": "PT70S",
+      "url": "https://youtube.com/shorts/246n74n30X4",
+      "thumbnail": "https://i.ytimg.com/vi/246n74n30X4/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close (Dec 30), all three reclaimed their lines: Cardano closed at $0.12639, back above its $0.12430 floor after three closes below it; Bitcoin closed at $49,949.03, back above its $49,338 base; Ether closed at $1,594.43, back above its $1,535.37 wall. This morning all three keep rising, but four-hour charts are stretched - tonight's close grades whether the reclaim holds."
+        ],
+        "fr": [
+          "Hier a la cloture (30 dec.), les trois ont repris leurs lignes : Cardano a cloture a 0,12639 $, de retour au-dessus de son plancher de 0,12430 $ apres trois clotures dessous; Bitcoin a cloture a 49 949,03 $, au-dessus de sa base de 49 338 $; Ether a cloture a 1 594,43 $, au-dessus de son mur de 1 535,37 $. Ce matin, les trois continuent de monter, mais les graphiques 4 h sont etires - la cloture de ce soir dira si la reprise tient."
         ]
       }
     },
