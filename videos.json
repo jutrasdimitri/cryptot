@@ -2137,6 +2137,24 @@
       }
     },
     {
+      "id": "pz8L4-VffCA",
+      "type": "short",
+      "title": "What Is a Seed Phrase? Explained Simply",
+      "date": "2027-01-01",
+      "duration": "0:55",
+      "durationISO": "PT55S",
+      "url": "https://youtube.com/shorts/pz8L4-VffCA",
+      "thumbnail": "https://i.ytimg.com/vi/pz8L4-VffCA/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "What is a seed phrase, in plain language? It is a short list of words, usually twelve or twenty-four, that can rebuild your whole crypto wallet - every address and every private key inside it. That is why the words are written on paper, kept offline, and never photographed, never typed into a website, and never shared. Lose the list and break the wallet, and there is no reset button. Education only."
+        ],
+        "fr": [
+          "C est quoi une seed phrase, en langage clair? C est une courte liste de mots, habituellement douze ou vingt-quatre, qui peut reconstruire ton portefeuille crypto au complet - chaque adresse et chaque cle privee qu il contient. C est pourquoi ces mots s ecrivent sur papier, se gardent hors ligne, et ne se photographient jamais, ne se tapent jamais sur un site web et ne se partagent jamais. Perds la liste et brise le portefeuille, et il n y a aucun bouton de reinitialisation. Education seulement."
+        ]
+      }
+    },
+    {
       "id": "DK7JGBbAGx0",
       "type": "short",
       "title": "Year-End Closes: Ether Held, Bitcoin Missed by $22",
