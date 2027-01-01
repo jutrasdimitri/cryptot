@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -2133,6 +2133,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "DK7JGBbAGx0",
+      "type": "short",
+      "title": "Year-End Closes: Ether Held, Bitcoin Missed by $22",
+      "date": "2027-01-01",
+      "duration": "1:08",
+      "durationISO": "PT1M8S",
+      "url": "https://youtube.com/shorts/DK7JGBbAGx0",
+      "thumbnail": "https://i.ytimg.com/vi/DK7JGBbAGx0/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close, the year ended with a split verdict. Cardano closed at $0.12457, just above its $0.12430 floor. Bitcoin closed at $49,315.76, $22 below its $49,338 base. Ether closed at $1,597.38, $62 above its $1,535.37 wall. That closes December: Cardano -15.3%, Bitcoin -17.2%, Ether -4.0%. Fear and Greed sits at 19, extreme fear. This morning all three are quietly green, and tonight brings the first close of 2027."
+        ],
+        "fr": [
+          "Hier a la cloture, l annee s est terminee sur un verdict partage. Cardano a cloture a 0,12457 $, juste au-dessus de son plancher de 0,12430 $. Bitcoin a cloture a 49 315,76 $, 22 $ sous sa base de 49 338 $. Ether a cloture a 1 597,38 $, 62 $ au-dessus de son mur de 1 535,37 $. Bilan de decembre : Cardano -15,3 %, Bitcoin -17,2 %, Ether -4,0 %. L indice peur et cupidite est a 19, peur extreme. Ce matin, les trois sont legerement dans le vert, et ce soir vient la premiere cloture de 2027."
         ]
       }
     },
