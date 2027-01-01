@@ -78,6 +78,31 @@
       }
     },
     {
+      "id": "tTmjvSac85I",
+      "type": "longform",
+      "title": "2026 Ended Split: Ether Held, Bitcoin Missed by $22",
+      "date": "2027-01-01",
+      "duration": "10:14",
+      "durationISO": "PT10M14S",
+      "url": "https://www.youtube.com/watch?v=tTmjvSac85I",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/tTmjvSac85I",
+      "thumbnail": "https://i.ytimg.com/vi/tTmjvSac85I/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "The year ended split at yesterday's close: Cardano closed at $0.12457, just above its $0.12430 floor; Bitcoin closed at $49,315.76, $22 below its $49,338 base; Ether closed at $1,597.38, $62 above its $1,535.37 wall - December final: ADA -15.3%, BTC -17.2%, ETH -4.0%",
+          "First day of 2027 so far: ADA near $0.12774, BTC near $48,994 still under its base, ETH near $1,613, SOL near $60.64, XRP near $0.75 - tonight brings the first close of 2027",
+          "Relay paused 67 chains this morning and is restoring in stages, no user wallets drained",
+          "Power 5 TA coin by coin plus Fear & Greed 19 (Extreme Fear), plain language, levels first"
+        ],
+        "fr": [
+          "L annee s est terminee partagee a la cloture d hier : Cardano a cloture a 0,12457 $, juste au-dessus de son plancher de 0,12430 $ ; Bitcoin a cloture a 49 315,76 $, 22 $ sous sa base de 49 338 $ ; Ether a cloture a 1 597,38 $, 62 $ au-dessus de son mur de 1 535,37 $ - bilan de decembre : ADA -15,3 %, BTC -17,2 %, ETH -4,0 %",
+          "Premier jour de 2027 jusqu ici : ADA pres de 0,12774 $, BTC pres de 48 994 $ toujours sous sa base, ETH pres de 1 613 $, SOL pres de 60,64 $, XRP pres de 0,75 $ - ce soir, la premiere cloture de 2027",
+          "Relay a mis 67 chaines en pause ce matin et restaure par etapes, aucun portefeuille utilisateur draine",
+          "Analyse technique Power 5 coin par coin plus Fear & Greed 19 (peur extreme), en langage simple, les niveaux d abord"
+        ]
+      }
+    },
+    {
       "id": "x4t9F_Kj7Zw",
       "type": "longform",
       "title": "Bitcoin Topped $51,657, Then Faded: Year-End Close Decides",
