@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "channel": "https://www.youtube.com/@cryptoTshop",
   "videos": [
     {
@@ -2158,6 +2158,24 @@
           "Les niveaux Power 5 en langage clair : ADA, ETH, SOL, XRP, BTC",
           "Ce que les analystes surveillent : Dan Gambardello, George (CryptosRUs), CoinsKid, Ben Cowen, CryptoFace",
           "Les niveaux à surveiller cette semaine : clôture ADA au-dessus de 0,2564 $, BTC au-dessus de 85 300 $, ETH au mur des 2 800 $"
+        ]
+      }
+    },
+    {
+      "id": "SlMJEKUhi74",
+      "type": "short",
+      "title": "First Close of 2027 Broke the Lines: Floors Lost",
+      "date": "2027-01-02",
+      "duration": "1:09",
+      "durationISO": "PT1M9S",
+      "url": "https://youtube.com/shorts/SlMJEKUhi74",
+      "thumbnail": "https://i.ytimg.com/vi/SlMJEKUhi74/hqdefault.jpg",
+      "topics": {
+        "en": [
+          "Yesterday at the close, the first day of 2027 broke the lines year-end had saved. Cardano closed at $0.12232, below its $0.12430 floor. Bitcoin closed at $47,320, about $2,018 below its $49,338 base. Ether closed at $1,548.18, above its $1,535.37 wall by only $13. This morning Cardano nears its $0.11661 double bottom, Bitcoin dipped below its bust line, and Ether slipped under its wall. Fear and Greed is at 12, extreme fear."
+        ],
+        "fr": [
+          "Hier a la cloture, le premier jour de 2027 a casse les lignes que la fin d annee avait sauvees. Cardano a cloture a 0,12232 $, sous son plancher de 0,12430 $. Bitcoin a cloture a 47 320 $, environ 2 018 $ sous sa base de 49 338 $. Ether a cloture a 1 548,18 $, au-dessus de son mur de 1 535,37 $ de seulement 13 $. Ce matin, Cardano approche son double creux de 0,11661 $, Bitcoin est passe sous sa ligne de bust et Ether a glisse sous son mur. L indice peur et cupidite est a 12, peur extreme."
         ]
       }
     },
